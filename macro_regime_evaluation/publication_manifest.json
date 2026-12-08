@@ -1,0 +1,330 @@
+{
+  "published": "2026-12-08",
+  "scope": "existing completed research only; no new inference",
+  "files": [
+    {
+      "path": "studies/01_Eight_Configurations_Reference/published_results/recomputed_results/configuration_summary.csv",
+      "sha256": "84bfc6931ebb014167e34d46f614622eb0662c39c586f644961263a90585eebd",
+      "source_sha256": "0017c01bfe8046b399228a6bd32e042bab881db19b6062378dc31c79d0becefb",
+      "publication_transform": "aggregate CSV serialization; subgroup cells with n<30 excluded"
+    },
+    {
+      "path": "studies/01_Eight_Configurations_Reference/published_results/recomputed_results/by_country.csv",
+      "sha256": "750222fc93baba820da4f9fd358cb5d0aaba5f6b0a9171ba9c6ccb7bf28b0542",
+      "source_sha256": "975768c8451bf8870918a9119eeefba0f274de951ee752b8dba7b812bd989a29",
+      "publication_transform": "aggregate CSV serialization; subgroup cells with n<30 excluded"
+    },
+    {
+      "path": "studies/02_Prompt_Reasons_1440_Validation/published_results/results/large_reason_validation_20261201/metrics.csv",
+      "sha256": "2c57c9d79bd46a4f25aff1a74c8267672eb07d1e53a2114e7cabdcd4c6107bac",
+      "source_sha256": "250bd0908bbb12d8c9f7b24f6f534a58b8632a9b2b41fd4b7326ca5d9bd44d66",
+      "publication_transform": "aggregate CSV serialization; subgroup cells with n<30 excluded"
+    },
+    {
+      "path": "studies/02_Prompt_Reasons_1440_Validation/published_results/results/large_reason_validation_20261201/quality_checks.csv",
+      "sha256": "5461bb9292ef6cbd89fd063f8b6134be2c72b105d05bb1f2a49c200b2b4ca0d3",
+      "source_sha256": "5461bb9292ef6cbd89fd063f8b6134be2c72b105d05bb1f2a49c200b2b4ca0d3",
+      "publication_transform": "aggregate CSV serialization; subgroup cells with n<30 excluded"
+    },
+    {
+      "path": "studies/02_Prompt_Reasons_1440_Validation/published_results/results/large_reason_validation_20261201/by_country.csv",
+      "sha256": "f1cf44a6baa88c64753a7eed72e052e0f2ff8a9c1a9d13271ec5f5c6ea53b268",
+      "source_sha256": "0373ef00efbcfd27573497df545c1cbe23de1ede0ad19a9ac956184d4e22090e",
+      "publication_transform": "aggregate CSV serialization; subgroup cells with n<30 excluded"
+    },
+    {
+      "path": "studies/02_Prompt_Reasons_1440_Validation/published_results/results/large_reason_validation_20261201/by_month.csv",
+      "sha256": "75732cb9bc8bde6fb6e2b00c08be6b4152ff0f972122b9e50b3d937ed803e593",
+      "source_sha256": "dff10aff0901420ea387de26c12d983825115ccc139feac59d1e7782a6fb4c2c",
+      "publication_transform": "aggregate CSV serialization; subgroup cells with n<30 excluded"
+    },
+    {
+      "path": "studies/02_Prompt_Reasons_1440_Validation/published_results/results/large_reason_validation_20261201/paired_comparison.json",
+      "sha256": "ad6021d7027e54ff5a0a3f1782621322c34e4fe64e8e962978499ca9ad17ca93",
+      "source_sha256": "0a1249395b7d44ea93ff5e735b0345f5ec8a3bd3b613acf7b061903b4bda9be3",
+      "publication_transform": "JSON serialization"
+    },
+    {
+      "path": "studies/02_Prompt_Reasons_1440_Validation/published_results/results/large_reason_validation_20261201/sample_counts.csv",
+      "sha256": "02ad67e028faa32c72fe2f8e8ee051320fdb48b8cf4e05f87887dbb3fe73aa2b",
+      "source_sha256": "02ad67e028faa32c72fe2f8e8ee051320fdb48b8cf4e05f87887dbb3fe73aa2b",
+      "publication_transform": "aggregate CSV serialization; subgroup cells with n<30 excluded"
+    },
+    {
+      "path": "studies/02_Prompt_Reasons_1440_Validation/published_results/results/large_reason_validation_20261201/history_availability_diagnostics.csv",
+      "sha256": "1f03670bcd92e6d244eeb2db171caef5bdfe7f40172bf08d3ea72a543cea88ac",
+      "source_sha256": "6f22200dd17869f91a51ac8598714012ec7107a60bd2f836de88042a63840d8e",
+      "publication_transform": "aggregate CSV serialization; subgroup cells with n<30 excluded"
+    },
+    {
+      "path": "studies/02_Prompt_Reasons_1440_Validation/published_results/results/reason_prompt_pilot_20261117/metrics.csv",
+      "sha256": "4fd86a03c736d2378746bd74fbfd6164db72cbcee81a2591ca22f6dc51896d5e",
+      "source_sha256": "11c610a3bf01d5807202663820c7b5078b92bbbe4cbb3225b0b869f4ac43db87",
+      "publication_transform": "aggregate CSV serialization; subgroup cells with n<30 excluded"
+    },
+    {
+      "path": "studies/02_Prompt_Reasons_1440_Validation/published_results/results/reason_prompt_pilot_20261117/quality_checks.csv",
+      "sha256": "04bbfad6da2b38a74af9a0289d953d68ac721829b12b8955bea30adfe74d83a8",
+      "source_sha256": "04bbfad6da2b38a74af9a0289d953d68ac721829b12b8955bea30adfe74d83a8",
+      "publication_transform": "aggregate CSV serialization; subgroup cells with n<30 excluded"
+    },
+    {
+      "path": "studies/02_Prompt_Reasons_1440_Validation/published_results/results/reason_prompt_pilot_20261117/paired_comparisons.csv",
+      "sha256": "304e5c337750ab86b4c903a8a30918291691deebffe0b54024a9be872af15c3a",
+      "source_sha256": "6a63e49aa4110b3fd67c879a68b067d6af077769f931d3ec33f1249347de2e83",
+      "publication_transform": "aggregate CSV serialization; subgroup cells with n<30 excluded"
+    },
+    {
+      "path": "studies/03_Distributions_W2_Moments/published_results/results/distribution_evaluation_20261117/configuration_summary.csv",
+      "sha256": "734a5979fdbe8220fea7045daabb7769ca4341999956211f3491a8b8bc539d51",
+      "source_sha256": "93bf3bc9d3a37e0f38240182b2ca58dc9fc5b46ddd36269b599dd1a4a9a0c650",
+      "publication_transform": "aggregate CSV serialization; subgroup cells with n<30 excluded"
+    },
+    {
+      "path": "studies/03_Distributions_W2_Moments/published_results/results/distribution_evaluation_20261117/pooled.csv",
+      "sha256": "7100f0d4b6bab6593326fc47fce514a22c1f22ea2a77cd77dd1ad0e73cdd75e4",
+      "source_sha256": "037050053ccd06acc64dfbb8b8c91aa0504e52f5958200260351524c9eb09d9b",
+      "publication_transform": "aggregate CSV serialization; subgroup cells with n<30 excluded"
+    },
+    {
+      "path": "studies/03_Distributions_W2_Moments/published_results/results/distribution_evaluation_20261117/by_country.csv",
+      "sha256": "02d43cb155864715c3c053e24a172ed1f6893b1d2667fc2e568c58cc7ef99b5f",
+      "source_sha256": "f6a1ccb09aa578c3704d9987b113dbd464702d9ef5e894ac3e34c671e14e3e0c",
+      "publication_transform": "aggregate CSV serialization; subgroup cells with n<30 excluded"
+    },
+    {
+      "path": "studies/03_Distributions_W2_Moments/published_results/results/distribution_evaluation_20261117/by_month.csv",
+      "sha256": "8978969ed075e781d56957fc43e298c1fec7bf4c7da78fd3504d30fe4497438e",
+      "source_sha256": "d64aeb5b045d2828f7db5b2bd34ee5174634b9dc770c56ef335a061b739a8d03",
+      "publication_transform": "aggregate CSV serialization; subgroup cells with n<30 excluded"
+    },
+    {
+      "path": "studies/03_Distributions_W2_Moments/published_results/results/distribution_evaluation_20261117/quality_checks.csv",
+      "sha256": "9b708cf1340cc4f692c50c964885471c6fb075186b383a871a9fa6297fcad017",
+      "source_sha256": "9b708cf1340cc4f692c50c964885471c6fb075186b383a871a9fa6297fcad017",
+      "publication_transform": "aggregate CSV serialization; subgroup cells with n<30 excluded"
+    },
+    {
+      "path": "studies/03_Distributions_W2_Moments/published_results/results/distribution_evaluation_20261117/paired_contrasts.csv",
+      "sha256": "c9852a37b15145b932bb6d1c328b6aaa9844c2f275167cf41c93c09bba455d23",
+      "source_sha256": "1e14d3cf26c424d0c536914fd351165052228d61b02a7311dbdd9704f91e1e05",
+      "publication_transform": "aggregate CSV serialization; subgroup cells with n<30 excluded"
+    },
+    {
+      "path": "studies/03_Distributions_W2_Moments/published_results/results/wasserstein2_evaluation_20261117/configuration_summary.csv",
+      "sha256": "c16d4fe3a6327074706b3b7bcc76508b57cb6721d054637ca100589d9f6b7a82",
+      "source_sha256": "bb72fcb0a09bd29dec898ca9b03939e8733649b98ce2443bf7b32964ebd5f2d3",
+      "publication_transform": "aggregate CSV serialization; subgroup cells with n<30 excluded"
+    },
+    {
+      "path": "studies/03_Distributions_W2_Moments/published_results/results/wasserstein2_evaluation_20261117/pooled.csv",
+      "sha256": "0117f110b866383e0eddd0988467fc16c4db276ed65d12022a993e37814a987a",
+      "source_sha256": "466730c8e0ff03892073921f7dd3e5e1179a6023b6c8fcb6a2f44ebc0cbdabd6",
+      "publication_transform": "aggregate CSV serialization; subgroup cells with n<30 excluded"
+    },
+    {
+      "path": "studies/03_Distributions_W2_Moments/published_results/results/wasserstein2_evaluation_20261117/by_country.csv",
+      "sha256": "13de8d1d0a1fd411bba4cfb4ce43e45662298fe6831d8a68974b5f66689850c4",
+      "source_sha256": "ea772ff24b6870f9ee444989dd4dc296ab91970c410f9c2de577d285dec2754b",
+      "publication_transform": "aggregate CSV serialization; subgroup cells with n<30 excluded"
+    },
+    {
+      "path": "studies/03_Distributions_W2_Moments/published_results/results/wasserstein2_evaluation_20261117/by_month.csv",
+      "sha256": "ab6498846ec3d9cbbc12f809819b132ba8f755b4283be3fd97c216ed34f79dc4",
+      "source_sha256": "f20c6194957753a5105c22cb8c852d6fa0bbedff890a7b82cea6ac6d1ad94ebd",
+      "publication_transform": "aggregate CSV serialization; subgroup cells with n<30 excluded"
+    },
+    {
+      "path": "studies/03_Distributions_W2_Moments/published_results/results/wasserstein2_evaluation_20261117/quality_checks.csv",
+      "sha256": "cbb552757ede9e43d4ff45968b9fda3f57281a658cbdf80ea20a51039f6ec497",
+      "source_sha256": "cbb552757ede9e43d4ff45968b9fda3f57281a658cbdf80ea20a51039f6ec497",
+      "publication_transform": "aggregate CSV serialization; subgroup cells with n<30 excluded"
+    },
+    {
+      "path": "studies/03_Distributions_W2_Moments/published_results/results/wasserstein2_evaluation_20261117/paired_contrasts.csv",
+      "sha256": "9cc247b94369728c0793e01534559fa917ac53c690788084a9a9d291af26465d",
+      "source_sha256": "f42e840df86c2494f0f7f6f23bf573bd4b1b3482119c1c1a32e162baae6c0c27",
+      "publication_transform": "aggregate CSV serialization; subgroup cells with n<30 excluded"
+    },
+    {
+      "path": "studies/03_Distributions_W2_Moments/published_results/results/moments_quantiles_evaluation_20261130/configuration_summary.csv",
+      "sha256": "6f2545e60a4ca36c3eb6bfdca229c101396007373b4624c85ed4b76b090397a4",
+      "source_sha256": "8bd85912705cc7bce27cb60d7cdf1769584e56c6af0b973f8048086ee294fb40",
+      "publication_transform": "aggregate CSV serialization; subgroup cells with n<30 excluded"
+    },
+    {
+      "path": "studies/03_Distributions_W2_Moments/published_results/results/moments_quantiles_evaluation_20261130/pooled.csv",
+      "sha256": "3e71341196d9a8b7944370decc846b1bb1dd7657c6365457cb3893b0bdc624a9",
+      "source_sha256": "3b9af0b0713882a28d878facb2bf09af0ac40905e9fbd07972f92b5f9497e8d9",
+      "publication_transform": "aggregate CSV serialization; subgroup cells with n<30 excluded"
+    },
+    {
+      "path": "studies/03_Distributions_W2_Moments/published_results/results/moments_quantiles_evaluation_20261130/by_country.csv",
+      "sha256": "3f7749327be45d8a7fafcb1ef12290d83831ca3dcb749fb5a2c39384882de315",
+      "source_sha256": "3f772c6526b2476d6d3d479595aa4940940a16a78e8b1c5fed9b64c0cf2ab01e",
+      "publication_transform": "aggregate CSV serialization; subgroup cells with n<30 excluded"
+    },
+    {
+      "path": "studies/03_Distributions_W2_Moments/published_results/results/moments_quantiles_evaluation_20261130/by_month.csv",
+      "sha256": "2c7046bfb14c4b3965e02b0104b25605abb15136d028b3773818b0aed44798e6",
+      "source_sha256": "9b323467f2d5c8cebee861bd8bb98c276677a0635f2cd4cef9ef14e40d1f0b1e",
+      "publication_transform": "aggregate CSV serialization; subgroup cells with n<30 excluded"
+    },
+    {
+      "path": "studies/03_Distributions_W2_Moments/published_results/results/moments_quantiles_evaluation_20261130/quality_checks.csv",
+      "sha256": "165e83b0c5f8671e79b0f1a7694789e9e80104dd533b265fbd3fd7a54d55bf66",
+      "source_sha256": "165e83b0c5f8671e79b0f1a7694789e9e80104dd533b265fbd3fd7a54d55bf66",
+      "publication_transform": "aggregate CSV serialization; subgroup cells with n<30 excluded"
+    },
+    {
+      "path": "studies/03_Distributions_W2_Moments/published_results/results/moments_quantiles_evaluation_20261130/focus_configuration_country_diagnostics.csv",
+      "sha256": "afe39b32799e89fafb814d1685c39f2679dc08b35c37749a2ab404a61a807767",
+      "source_sha256": "50c18710570e8c84c4519a794559cfa55cbdcae453b6968f76f63612a021214a",
+      "publication_transform": "aggregate CSV serialization; subgroup cells with n<30 excluded"
+    },
+    {
+      "path": "studies/04_Regime_Subgroups_Reasons_Forecasts/published_results/results/regime_representation_study_20261201/representation_metrics.csv",
+      "sha256": "4b4e7f03a80d80c27da5c5d04fa2a15843535f867ae8948af4bdaf0746388e2b",
+      "source_sha256": "ac614059586be3e5bcc3c02713fea9b8dc2502379802fe339515283f22a04809",
+      "publication_transform": "aggregate CSV serialization; subgroup cells with n<30 excluded"
+    },
+    {
+      "path": "studies/04_Regime_Subgroups_Reasons_Forecasts/published_results/results/regime_representation_study_20261201/paired_representation_contrasts.csv",
+      "sha256": "3a7c617a17919afbe191dbbe4b2c3f58f40036422ca6be165508cf4e8597a30e",
+      "source_sha256": "f262bf2ed3bc514b74a8aeada99116ae5c7dd47015536a5df5fea667f02ef2ff",
+      "publication_transform": "aggregate CSV serialization; subgroup cells with n<30 excluded"
+    },
+    {
+      "path": "studies/04_Regime_Subgroups_Reasons_Forecasts/published_results/results/regime_representation_study_20261201/quality_checks.csv",
+      "sha256": "e418232ed8b8740db41847c6aaa06d4cdea0799271794231ff4e148d59181ee0",
+      "source_sha256": "e418232ed8b8740db41847c6aaa06d4cdea0799271794231ff4e148d59181ee0",
+      "publication_transform": "aggregate CSV serialization; subgroup cells with n<30 excluded"
+    },
+    {
+      "path": "studies/04_Regime_Subgroups_Reasons_Forecasts/published_results/results/regime_representation_study_20261201/historical_subgroup_changes.csv",
+      "sha256": "86886ce3ede4c3ad90370e68172a0a67f6eac482249137620231fc83ed97171f",
+      "source_sha256": "908595681465f286a215489d619ef8b9c9c0cbadee62c3dfc03319c18274ad84",
+      "publication_transform": "aggregate CSV serialization; subgroup cells with n<30 excluded"
+    },
+    {
+      "path": "studies/04_Regime_Subgroups_Reasons_Forecasts/published_results/results/regime_representation_study_20261201/representation_subgroup_changes.csv",
+      "sha256": "9494c85621253937f6efda90194523b4fe9331362ac74464c090f126166eeb26",
+      "source_sha256": "fd5115956add528fc60c33a209162b2d6f7746d9e47d46fe9eb066c18b71311d",
+      "publication_transform": "aggregate CSV serialization; subgroup cells with n<30 excluded"
+    },
+    {
+      "path": "studies/04_Regime_Subgroups_Reasons_Forecasts/published_results/results/regime_representation_study_20261201/reason_source_audit.csv",
+      "sha256": "b6ba8febcb770167a16001e1233d9860910e8ea2f0280ea021257c79b9f3b65e",
+      "source_sha256": "f4b8e11b018dcf996aff72ec512a3d081ec700ce6a38b089b6dc57e0010b4075",
+      "publication_transform": "aggregate CSV serialization; subgroup cells with n<30 excluded"
+    },
+    {
+      "path": "studies/04_Regime_Subgroups_Reasons_Forecasts/published_results/results/predictive_regime_20261201/forecast_backtest_summary.csv",
+      "sha256": "63de1e6034df5fc4f32c2b1c1e381250b08f76e24d58da4e9c6e22d6e50bf8b3",
+      "source_sha256": "8abe906378526092c33f8c17137da7e453821c2027ce791ae613bd815a25b105",
+      "publication_transform": "aggregate CSV serialization; subgroup cells with n<30 excluded"
+    },
+    {
+      "path": "studies/04_Regime_Subgroups_Reasons_Forecasts/published_results/results/predictive_regime_20261201/numeric_forecast_backtest.csv",
+      "sha256": "3c62d5fafd9aa334ec74416d10809311ad44e6836ebe1f5ad244078fc28286d6",
+      "source_sha256": "7b2d1c5a64f526c6970d6e082a6e4122b11912a43f0b88f945f0ea09b674cea5",
+      "publication_transform": "aggregate CSV serialization; subgroup cells with n<30 excluded"
+    },
+    {
+      "path": "studies/04_Regime_Subgroups_Reasons_Forecasts/published_results/results/predictive_regime_20261201/training_maturity_audit.csv",
+      "sha256": "794546ae529993247c3096a8a4e67163164b82a57744b52574cbbcb928cde4ce",
+      "source_sha256": "794546ae529993247c3096a8a4e67163164b82a57744b52574cbbcb928cde4ce",
+      "publication_transform": "aggregate CSV serialization; subgroup cells with n<30 excluded"
+    },
+    {
+      "path": "studies/04_Regime_Subgroups_Reasons_Forecasts/published_results/results/predictive_regime_20261201/protocol.json",
+      "sha256": "dfdc106431de2d12d981a99deba1382fe3b21ff67056337f7fe2eb50d6c9517c",
+      "source_sha256": "30348d4f6bdd827dd2393bf965538f44c6f632b02b286216dda026f49ba7d947",
+      "publication_transform": "JSON serialization"
+    },
+    {
+      "path": "studies/04_Regime_Subgroups_Reasons_Forecasts/published_results/results/predictive_regime_20261201/quality_checks.csv",
+      "sha256": "8e68c152a7fb5d36ce0eb83f270512a66ba4e5bb8377f03046c235706cb1c54b",
+      "source_sha256": "8e68c152a7fb5d36ce0eb83f270512a66ba4e5bb8377f03046c235706cb1c54b",
+      "publication_transform": "aggregate CSV serialization; subgroup cells with n<30 excluded"
+    },
+    {
+      "path": "studies/04_Regime_Subgroups_Reasons_Forecasts/published_results/results/regime_reason_audit_20261201/similarity_summary.csv",
+      "sha256": "d8958f173e175ca3b0b0a09cc654077fe9dc116938abad2df8c13b2c05439782",
+      "source_sha256": "88edcd4113f4d87c3c1ddf5f773cd7236fa864778a366d48ce7b4e47dd3fe80d",
+      "publication_transform": "aggregate CSV serialization; subgroup cells with n<30 excluded"
+    },
+    {
+      "path": "studies/04_Regime_Subgroups_Reasons_Forecasts/published_results/results/regime_reason_audit_20261201/cross_prompt_summary.csv",
+      "sha256": "3a4effb3ff74fd33206cefa0c54ef3504088f1e24c7dfe7d6ff16f06a214ecfb",
+      "source_sha256": "2958f4c4714ba619e55cd93daf62e2c263fd0b802b4fc79c972cf67602c2b4f8",
+      "publication_transform": "aggregate CSV serialization; subgroup cells with n<30 excluded"
+    },
+    {
+      "path": "studies/04_Regime_Subgroups_Reasons_Forecasts/published_results/results/regime_reason_audit_20261201/reported_source_change_summary.csv",
+      "sha256": "b9b593d89df845bd2b5eae6e22316439658b029b9352c211783b01a65a8f79b9",
+      "source_sha256": "44fef0721c142f9b9b73f51c28122e07ef61a433a6041c7ccaa98163bf97a4f8",
+      "publication_transform": "aggregate CSV serialization; subgroup cells with n<30 excluded"
+    },
+    {
+      "path": "studies/05_Regime_720_Validation/published_results/results/regime_representation_720_20261201/representation_metrics.csv",
+      "sha256": "987650ca52653db7e19a9857b435aac0f0dea917af10a088a804d659d751130c",
+      "source_sha256": "7f7e01b571c13c0d65fa6396a2483bb006ecf5e1e7a921d9325dc8614e23f371",
+      "publication_transform": "aggregate CSV serialization; subgroup cells with n<30 excluded"
+    },
+    {
+      "path": "studies/05_Regime_720_Validation/published_results/results/regime_representation_720_20261201/paired_inference_with_intervals.csv",
+      "sha256": "efc5858fd8faa5f2e376693799be5160a6d10f9242fe29cc48cedf59eb14d615",
+      "source_sha256": "629335b53698c0c97d7e8f60c7a82b62571a32d67c0c854da53e86b5328e9589",
+      "publication_transform": "aggregate CSV serialization; subgroup cells with n<30 excluded"
+    },
+    {
+      "path": "studies/05_Regime_720_Validation/published_results/results/regime_representation_720_20261201/quality_checks.csv",
+      "sha256": "b0d350adb71fcdeca94c46306b4a64a6054f452f8a7bd7d30f74fa6d226b5d37",
+      "source_sha256": "b0d350adb71fcdeca94c46306b4a64a6054f452f8a7bd7d30f74fa6d226b5d37",
+      "publication_transform": "aggregate CSV serialization; subgroup cells with n<30 excluded"
+    },
+    {
+      "path": "studies/05_Regime_720_Validation/published_results/results/regime_representation_720_20261201/reason_repetition_by_source.csv",
+      "sha256": "2abe0643e7e5f9d25372660fe69e31eed667aa3dbdb1208ea84c4866ca2a48c1",
+      "source_sha256": "7a3c618808d0efa2b1796baab01470eb0c96caaf7fcbc30fa778491c4210c40e",
+      "publication_transform": "aggregate CSV serialization; subgroup cells with n<30 excluded"
+    },
+    {
+      "path": "studies/05_Regime_720_Validation/published_results/results/regime_representation_720_20261201/sample_size_matched_history_repetition.csv",
+      "sha256": "4a94afd2f020a12468f2c9a071028c764011123b833f67ad8572972ce8d5d4cd",
+      "source_sha256": "82521f67733e090b1c539c2046d95037d94818e6595c1bd7c708f07272f4a117",
+      "publication_transform": "aggregate CSV serialization; subgroup cells with n<30 excluded"
+    },
+    {
+      "path": "studies/05_Regime_720_Validation/published_results/results/regime_representation_720_20261201/complete_explanation_uniqueness.csv",
+      "sha256": "59e72d12525208cb8bdef835de92ef8e3394f80d96ccfe6ef70dbf482ec90802",
+      "source_sha256": "59e72d12525208cb8bdef835de92ef8e3394f80d96ccfe6ef70dbf482ec90802",
+      "publication_transform": "aggregate CSV serialization; subgroup cells with n<30 excluded"
+    },
+    {
+      "path": "studies/05_Regime_720_Validation/published_results/results/regime_representation_720_20261201/metrics_by_history_availability.csv",
+      "sha256": "e589c0874c2e901f8d0b8d36594adef19770964d7d4ae8278def7b3ce5057593",
+      "source_sha256": "e83f7541e80555210509fc1ce3d70af7ec33645f14f58481361aa2f426e7fded",
+      "publication_transform": "aggregate CSV serialization; subgroup cells with n<30 excluded"
+    },
+    {
+      "path": "studies/05_Regime_720_Validation/published_results/results/regime_representation_720_20261201/old_180_and_new_720_descriptive.csv",
+      "sha256": "b4d34a069563f001e47f12dfd8265a41fad1abfb2e7158e7171b0f08c424071f",
+      "source_sha256": "b4d34a069563f001e47f12dfd8265a41fad1abfb2e7158e7171b0f08c424071f",
+      "publication_transform": "aggregate CSV serialization; subgroup cells with n<30 excluded"
+    },
+    {
+      "path": "studies/05_Regime_720_Validation/published_results/results/regime_representation_720_20261201/representation_subgroup_changes.csv",
+      "sha256": "f16512127f599f53b2e17f6fd1aada3e94a413b182a5b9dc9b941158c9d728ef",
+      "source_sha256": "b338311ced75f60769608c17db7b0b58ccbe6db8d306fbf1fd878fa29d080387",
+      "publication_transform": "aggregate CSV serialization; subgroup cells with n<30 excluded"
+    },
+    {
+      "path": "studies/05_Regime_720_Validation/published_results/results/regime_representation_720_20261201/reason_source_audit.csv",
+      "sha256": "a8774dca6a022870aa0ea9988b3a7e1cb141b608d3d4d6b89cb8b031fbaee5f6",
+      "source_sha256": "b87c337d213a9f1db647f00226b285323e6f1e10a3cef11e7daae6745c374350",
+      "publication_transform": "aggregate CSV serialization; subgroup cells with n<30 excluded"
+    }
+  ]
+}

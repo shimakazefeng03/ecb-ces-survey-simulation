@@ -1,0 +1,4 @@
+before,after,n,gained_correct,lost_correct,accuracy_change_pp,w2_change,brier_change,exploratory_mcnemar_exact_p
+original_probs_only,original_with_reasons,180,2,7,-2.777777777777779,-0.0112034047676951,-0.0203344444444444,0.1796875
+original_with_reasons,revised_with_reasons,180,3,6,-1.6666666666666607,0.0280429079252686,0.0123900000000001,0.5078125
+original_probs_only,revised_with_reasons,180,1,9,-4.444444444444439,0.0168395031575735,-0.0079444444444443,0.021484375

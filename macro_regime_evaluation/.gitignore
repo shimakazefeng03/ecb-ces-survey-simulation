@@ -1,0 +1,30 @@
+# Restore local companion data without publishing respondent records.
+**/data/
+**/experiments/**
+**/results/
+**/recomputed_results/
+**/__pycache__/
+**/.ipynb_checkpoints/
+*.jsonl
+*.zip
+.env*
+*.log
+# This source helper is required; it contains no respondent data.
+!studies/02_Prompt_Reasons_1440_Validation/experiments/
+!studies/02_Prompt_Reasons_1440_Validation/experiments/fixed_lag_regime_20261107/
+!studies/02_Prompt_Reasons_1440_Validation/experiments/fixed_lag_regime_20261107/regime_pipeline.py
+!studies/01_Eight_Configurations_Reference/experiments/
+!studies/01_Eight_Configurations_Reference/experiments/fixed_lag_regime_20261107/
+!studies/01_Eight_Configurations_Reference/experiments/indicator_lag_no_history_20261107/
+!studies/01_Eight_Configurations_Reference/experiments/indicator_lag_v2_20261107/
+!studies/01_Eight_Configurations_Reference/experiments/legacy_lag_completion_20261107/
+!studies/01_Eight_Configurations_Reference/experiments/indicator_lag_v2_20261107/experiment.py
+!studies/01_Eight_Configurations_Reference/experiments/indicator_lag_v2_20261107/expand_verified_calendar.py
+!studies/01_Eight_Configurations_Reference/experiments/indicator_lag_v2_20261107/finalize_results.py
+!studies/01_Eight_Configurations_Reference/experiments/indicator_lag_no_history_20261107/run_no_history.py
+!studies/01_Eight_Configurations_Reference/experiments/legacy_lag_completion_20261107/run_legacy_completion.py
+!studies/01_Eight_Configurations_Reference/experiments/fixed_lag_regime_20261107/regime_pipeline.py
+
+# Curated aggregate extracts are intentionally public.
+!studies/*/published_results/**/
+!studies/*/published_results/**

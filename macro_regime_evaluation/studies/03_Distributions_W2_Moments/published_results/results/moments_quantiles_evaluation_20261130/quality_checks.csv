@@ -1,0 +1,9 @@
+check,passed
+complete_2940_rows_in_each_of_eight_arms,True
+identical_actual_labels_and_keys,True
+country_groups_490_and_month_cells_10,True
+degenerate_kurtosis_kept_missing,True
+tied_modes_retained,True
+48_country_moments_quantiles_match_independent_observation_calculations,True
+quantiles_ordered_and_on_support,True
+sources_unchanged,True

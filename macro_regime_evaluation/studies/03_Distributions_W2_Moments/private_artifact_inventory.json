@@ -1,0 +1,132 @@
+[
+  {
+    "path": "results/wasserstein2_evaluation_20261117/by_country_month.csv",
+    "sha256": "f20c4dc918f73b0075f4075825c088de0774dc6c7317fac9bb7fb59346b77609",
+    "bytes": 785391
+  },
+  {
+    "path": "results/wasserstein2_evaluation_20261117/quality_checks.csv",
+    "sha256": "cbb552757ede9e43d4ff45968b9fda3f57281a658cbdf80ea20a51039f6ec497",
+    "bytes": 951
+  },
+  {
+    "path": "results/wasserstein2_evaluation_20261117/by_country.csv",
+    "sha256": "ea772ff24b6870f9ee444989dd4dc296ab91970c410f9c2de577d285dec2754b",
+    "bytes": 25624
+  },
+  {
+    "path": "results/wasserstein2_evaluation_20261117/configuration_summary.csv",
+    "sha256": "bb72fcb0a09bd29dec898ca9b03939e8733649b98ce2443bf7b32964ebd5f2d3",
+    "bytes": 8843
+  },
+  {
+    "path": "results/wasserstein2_evaluation_20261117/by_month.csv",
+    "sha256": "f20c6194957753a5105c22cb8c852d6fa0bbedff890a7b82cea6ac6d1ad94ebd",
+    "bytes": 188575
+  },
+  {
+    "path": "results/wasserstein2_evaluation_20261117/pooled.csv",
+    "sha256": "466730c8e0ff03892073921f7dd3e5e1179a6023b6c8fcb6a2f44ebc0cbdabd6",
+    "bytes": 4660
+  },
+  {
+    "path": "results/wasserstein2_evaluation_20261117/paired_contrasts.csv",
+    "sha256": "f42e840df86c2494f0f7f6f23bf573bd4b1b3482119c1c1a32e162baae6c0c27",
+    "bytes": 946
+  },
+  {
+    "path": "results/wasserstein2_evaluation_20261117/manifest.json",
+    "sha256": "51b3faef86ba983d68bf608787138672b609edc7470972141ddefcba6ec480e1",
+    "bytes": 1069
+  },
+  {
+    "path": "results/moments_quantiles_evaluation_20261130/by_country_month.csv",
+    "sha256": "9be1b689f3966e838b9c091bcbee9b508a8fd3ac9dc7608bb70bbf79d179d13a",
+    "bytes": 1344430
+  },
+  {
+    "path": "results/moments_quantiles_evaluation_20261130/quality_checks.csv",
+    "sha256": "165e83b0c5f8671e79b0f1a7694789e9e80104dd533b265fbd3fd7a54d55bf66",
+    "bytes": 341
+  },
+  {
+    "path": "results/moments_quantiles_evaluation_20261130/by_country.csv",
+    "sha256": "3f772c6526b2476d6d3d479595aa4940940a16a78e8b1c5fed9b64c0cf2ab01e",
+    "bytes": 37267
+  },
+  {
+    "path": "results/moments_quantiles_evaluation_20261130/configuration_summary.csv",
+    "sha256": "8bd85912705cc7bce27cb60d7cdf1769584e56c6af0b973f8048086ee294fb40",
+    "bytes": 4341
+  },
+  {
+    "path": "results/moments_quantiles_evaluation_20261130/by_month.csv",
+    "sha256": "9b323467f2d5c8cebee861bd8bb98c276677a0635f2cd4cef9ef14e40d1f0b1e",
+    "bytes": 281873
+  },
+  {
+    "path": "results/moments_quantiles_evaluation_20261130/focus_configuration_country_diagnostics.csv",
+    "sha256": "50c18710570e8c84c4519a794559cfa55cbdcae453b6968f76f63612a021214a",
+    "bytes": 5492
+  },
+  {
+    "path": "results/moments_quantiles_evaluation_20261130/pooled.csv",
+    "sha256": "3b9af0b0713882a28d878facb2bf09af0ac40905e9fbd07972f92b5f9497e8d9",
+    "bytes": 7004
+  },
+  {
+    "path": "results/moments_quantiles_evaluation_20261130/manifest.json",
+    "sha256": "e27f3025c07352ae79cc63ba6bded5eae7606e734d49408ff694d2e8a50d2101",
+    "bytes": 1253
+  },
+  {
+    "path": "results/legacy_lag_completion_20261107/all_eight_summary.csv",
+    "sha256": "0017c01bfe8046b399228a6bd32e042bab881db19b6062378dc31c79d0becefb",
+    "bytes": 742
+  },
+  {
+    "path": "results/legacy_lag_completion_20261107/all_eight_predictions.csv",
+    "sha256": "aed118b8f2bdd5e485186ad1cbc733321b22e80872721ddbc325024e26fa3af5",
+    "bytes": 1871567
+  },
+  {
+    "path": "results/distribution_evaluation_20261117/by_country_month.csv",
+    "sha256": "7e73280bf852879dc770462acc760f745758976ceb06600758970f52a5e81560",
+    "bytes": 764396
+  },
+  {
+    "path": "results/distribution_evaluation_20261117/quality_checks.csv",
+    "sha256": "9b708cf1340cc4f692c50c964885471c6fb075186b383a871a9fa6297fcad017",
+    "bytes": 1000
+  },
+  {
+    "path": "results/distribution_evaluation_20261117/by_country.csv",
+    "sha256": "f6a1ccb09aa578c3704d9987b113dbd464702d9ef5e894ac3e34c671e14e3e0c",
+    "bytes": 23467
+  },
+  {
+    "path": "results/distribution_evaluation_20261117/configuration_summary.csv",
+    "sha256": "93bf3bc9d3a37e0f38240182b2ca58dc9fc5b46ddd36269b599dd1a4a9a0c650",
+    "bytes": 6768
+  },
+  {
+    "path": "results/distribution_evaluation_20261117/by_month.csv",
+    "sha256": "d64aeb5b045d2828f7db5b2bd34ee5174634b9dc770c56ef335a061b739a8d03",
+    "bytes": 173558
+  },
+  {
+    "path": "results/distribution_evaluation_20261117/pooled.csv",
+    "sha256": "037050053ccd06acc64dfbb8b8c91aa0504e52f5958200260351524c9eb09d9b",
+    "bytes": 4264
+  },
+  {
+    "path": "results/distribution_evaluation_20261117/paired_contrasts.csv",
+    "sha256": "1e14d3cf26c424d0c536914fd351165052228d61b02a7311dbdd9704f91e1e05",
+    "bytes": 1632
+  },
+  {
+    "path": "results/distribution_evaluation_20261117/manifest.json",
+    "sha256": "b72e8fcb3708ed4610ae493c830ae0efaf9cdab9a02c1459c3202be3c3b8c387",
+    "bytes": 468
+  }
+]
