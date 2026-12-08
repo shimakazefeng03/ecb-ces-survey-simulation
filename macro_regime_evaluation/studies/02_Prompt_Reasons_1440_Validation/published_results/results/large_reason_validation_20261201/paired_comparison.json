@@ -1,0 +1,15 @@
+{
+  "n": 1440,
+  "accuracy_difference": -0.004861111111111111,
+  "reasons_only_correct": 33,
+  "original_only_correct": 40,
+  "paired_exact_p_value": 0.48278855684402133,
+  "paired_bootstrap_95ci": [
+    -0.016666666666666666,
+    0.006944444444444444
+  ],
+  "month_block_bootstrap_95ci": [
+    -0.01666666666666664,
+    0.005555555555555573
+  ]
+}

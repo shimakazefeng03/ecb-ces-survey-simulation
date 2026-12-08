@@ -1,0 +1,31 @@
+{
+  "window": 36,
+  "horizons": [
+    6,
+    12
+  ],
+  "features": [
+    "hicp",
+    "deposit_rate",
+    "unemployment",
+    "food_hicp",
+    "energy_index",
+    "nominal_gdp",
+    "government_debt",
+    "household_income"
+  ],
+  "classifier": "pooled direct multinomial logistic; C=1 fixed; country dummies; current z and 3-month z changes",
+  "numeric_forecaster": "direct multi-output ridge alpha=10 fixed",
+  "label_definition": "Future lag-aligned macro context classified using the origin-frozen scaler and centroids, never a future-fitted regime label",
+  "maturity": "Training target cutoff strictly before forecast origin cutoff; preceding 36 origin months only",
+  "local_labels": "Ordered within origin by centroid HICP/unemployment/deposit; not permanent global economic-state names",
+  "probabilities": "Classifier probabilities are estimated, not assumed calibrated; current distance memberships are not forecast probabilities",
+  "limitations": [
+    "revised macro snapshots under assumed publication lags",
+    "future macro-information profiles, not official forecasts or household-finance outcomes",
+    "rolling state definitions may shift; target and predictions use same origin basis",
+    "12-month targets not yet observed are retained and excluded explicitly from scoring",
+    "short common backtest; no external validation or tuning"
+  ],
+  "source_sha256": "9ed0f26debc0e0348b284f7ec2390af94ab82da1d234c37cb6cd2ca9ba19c38d"
+}

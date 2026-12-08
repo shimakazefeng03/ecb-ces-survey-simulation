@@ -1,0 +1,6 @@
+check,passed
+all_training_targets_mature_before_origin,True
+unique_country_origin_horizon,True
+probabilities_valid,True
+no_CES_labels_used,True
+current_states_match_existing_frozen_states,True

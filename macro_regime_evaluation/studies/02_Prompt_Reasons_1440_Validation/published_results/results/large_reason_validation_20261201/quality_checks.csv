@@ -1,0 +1,6 @@
+check,passed
+complete_paired_sample,True
+no_duplicate_row_arm,True
+all_expected_model,True
+all_probabilities_valid,True
+protocol_lock_verified,True

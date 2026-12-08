@@ -26,3 +26,7 @@
 后续实验围绕宏观因子、回答变化、长历史摘要、多模型组合和本地微调展开，实验安排见 [PROTOCOL.md](experiments/ces_mps/PROTOCOL.md)。
 
 This paper uses data from the ECB Consumer Expectations Survey. Source: ECB Consumer Expectations Survey.
+
+## Six-country macro and regime experiments
+
+English source code, clean notebooks, aggregate results and reproduction instructions: [macro_regime_evaluation](macro_regime_evaluation/README.md).

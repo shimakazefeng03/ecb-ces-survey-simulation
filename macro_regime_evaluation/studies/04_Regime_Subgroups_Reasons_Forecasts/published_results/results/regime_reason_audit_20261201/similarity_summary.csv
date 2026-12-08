@@ -1,0 +1,11 @@
+dataset,arm,n,exact_duplicate_share_within_arm,number_masked_duplicate_share_within_arm,median_nearest_other_person_cosine,near_template_share_cosine_ge_09,cross_context_near_template_share
+larger_validation,original_with_reasons,1440,0.0,0.0,0.3117205798625946,0.0,0.0
+regime_representations,current_description,180,0.0,0.0,0.2651892006397247,0.0,0.0
+regime_representations,current_label,180,0.0,0.0,0.295141190290451,0.0,0.0
+regime_representations,current_memberships,180,0.0,0.0,0.2957214266061783,0.0,0.0
+regime_representations,current_numeric,180,0.0,0.0,0.2673031538724899,0.0,0.0
+regime_representations,forecast_12m,180,0.0,0.0,0.2807528078556061,0.0,0.0
+regime_representations,forecast_6m,180,0.0,0.0,0.2754909545183182,0.0,0.0
+regime_representations,raw_control,180,0.0,0.0,0.303958460688591,0.0,0.0
+small_pilot,original_with_reasons,360,0.0,0.0,0.2880486696958542,0.0,0.0
+small_pilot,revised_with_reasons,180,0.0,0.0,0.2555219531059265,0.0,0.0

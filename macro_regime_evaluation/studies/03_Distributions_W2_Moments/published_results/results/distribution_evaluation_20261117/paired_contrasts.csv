@@ -1,0 +1,9 @@
+comparison,before,after,delta_mean_country_month_jsd,ci95_low,ci95_high,fraction_country_months_jsd_improved,accuracy_change_pp
+"Legacy regime, no history",legacy_raw_no_history,legacy_raw_regime_no_history,0.0005907534720525,-0.0002522352099624,0.0013806161772351,0.4659863945578231,-1.1904761904761905
+"Legacy regime, history",old_lag_raw_history,legacy_raw_regime_history,0.0017755469421162,0.0011964908442928,0.002356606755501,0.3537414965986394,-2.2657612747452175e-16
+"Updated regime, no history",no_history_raw_macro,no_history_raw_macro_regime,-0.0002613933196313,-0.000976442679081,0.0004349083915352,0.4761904761904761,-1.2244897959183678
+"Updated regime, history",indicator_lag_raw_history,indicator_lag_raw_history_regime,0.0012188834914277,0.0006584059710839,0.0018046555077578,0.3945578231292517,-0.0340136054421765
+"Updated lag, no history/no regime",legacy_raw_no_history,no_history_raw_macro,0.0006682830644305,0.0001657154911357,0.0011876350315817,0.4217687074829932,-0.10204081632653
+"Updated lag, no history/regime",legacy_raw_regime_no_history,no_history_raw_macro_regime,-0.0001838637272532,-0.0008369989958137,0.0004584424818656,0.54421768707483,-0.1360544217687075
+"Updated lag, history/no regime",old_lag_raw_history,indicator_lag_raw_history,0.000480518244355,-2.932327406779877e-05,0.0009793795949037,0.4251700680272108,0.1360544217687071
+"Updated lag, history/regime",legacy_raw_regime_history,indicator_lag_raw_history_regime,-7.614520633339068e-05,-0.0005889696804993,0.0004326699924016,0.5034013605442177,0.1020408163265308
