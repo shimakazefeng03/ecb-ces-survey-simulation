@@ -14,8 +14,10 @@ git switch -c feat/your-change
 
 ## 代码与结果
 
+- `studies/`：每项研究独立成目录，包含 notebook、说明和配套结果；新增研究也放在这里，入口见 [研究索引](../studies/README.md)。
+
 - `scripts/`：已完成研究，Qwen 使用 MLX Metal。运行前按本机环境设置模型路径。
-- `experiments/ces_mps/`：PyTorch MPS 后续实验，安排见 [PROTOCOL.md](experiments/ces_mps/PROTOCOL.md)。
+- `experiments/ces_mps/`：PyTorch MPS 后续实验，安排见 [PROTOCOL.md](../experiments/ces_mps/PROTOCOL.md)。
 - `reports/KEY_RESULTS.md` 与 `reports/key_results.csv`：协作展示的精选结果。
 - 完整结果、图表、原始数据、模型权重和运行日志保存在本地。数据入口见 [DATA_ACCESS.md](DATA_ACCESS.md)，API 凭据使用本机凭据管理器。
 

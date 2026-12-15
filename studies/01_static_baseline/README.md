@@ -134,7 +134,7 @@ country_mode on accuracy and F1, and it is still behind persona_cell on Brier.
 | `six_country_static_persona_baseline_2020_2026.csv` | one row per respondent-wave: country, survey timing, static persona characteristics, survey weight | persona columns only |
 | `six_country_c3110_labels_evaluation_only_2020_2026.csv` | the c3110 answer for each respondent-wave | **no** (used only for scoring) |
 
-Both files are derived from the ECB CES microdata. **Do not commit them to this repository.** See `DATA_ACCESS.md`.
+Both files are derived from the ECB CES microdata. **Do not commit them to this repository.** See [data access](../../docs/DATA_ACCESS.md).
 
 ## Running (Models 1 and 2)
 

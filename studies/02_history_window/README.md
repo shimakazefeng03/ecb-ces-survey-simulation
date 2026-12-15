@@ -2,7 +2,7 @@
 
 Adds each respondent's own earlier answers to the static persona prompt and varies how many are shown
 (window 0 / 3 / 6 / 12). Target, rows, model and scores are those of the
-[static baseline](../six_country_static_baseline/), so window 0 is the static baseline re-run under identical conditions.
+[static baseline](../01_static_baseline/), so window 0 is the static baseline re-run under identical conditions.
 
 - Notebook: [`six_country_history_window.ipynb`](six_country_history_window.ipynb)
 - Aggregate results: [`results/`](results/)
@@ -76,13 +76,13 @@ Per-country tables, the predicted vs actual distribution, and the stayed/changed
 
 **Locally:** put the three Drive files (`six_country_static_persona_baseline_2020_2026.csv`,
 `six_country_c3110_labels_evaluation_only_2020_2026.csv`, `six_country_history_up_to12_2020_2026.csv`) into
-`history_window/data/`. Put `ANTHROPIC_API_KEY=...` in `history_window/.env`, then run:
+`studies/02_history_window/data/`. Put `ANTHROPIC_API_KEY=...` in `studies/02_history_window/.env`, then run:
 
 ```bash
 python3 -m venv .venv && .venv/bin/pip install "anthropic>=2.3" "pandas==2.3.3" scipy scikit-learn ipykernel
 ```
 
-Open the notebook with the `.venv` kernel and run all cells. Answers are cached per window in `data/runs/`, so an
+Run Jupyter from `studies/02_history_window/`, open the notebook with the `.venv` kernel and run all cells. Answers are cached per window in `data/runs/`, so an
 interrupted run resumes where it stopped. A full run is 4,800 calls (3.45M input and 0.23M output tokens, about
 $0.46) and takes about 12 minutes.
 
