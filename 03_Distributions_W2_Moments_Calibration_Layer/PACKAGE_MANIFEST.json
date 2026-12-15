@@ -1,0 +1,222 @@
+[
+  {
+    "path": "03_Distributions_W2_Moments.ipynb",
+    "sha256": "ff4607f10bb12ef79baf2b0953934a4093fe2804711f224fdd3edaf345837230"
+  },
+  {
+    "path": "ORIGINAL_RUNTIME_VERSIONS.txt",
+    "sha256": "ffc6b6559361ce60c7577e04dfce47c5c33bada839c2b4dee2f48dc9e43284c0"
+  },
+  {
+    "path": "requirements.txt",
+    "sha256": "c2cf59d0ecd5d9dbfd0c0deccd437fe60f36c1434ae60968791980e5dbc49fbd"
+  },
+  {
+    "path": "results/calibration_evaluation_20261208/CALIBRATION_REPORT.md",
+    "sha256": "dfdb5ea9b76d35ed4c011d26e3670600aadbb1a5929704e3cfb48d68529e7917"
+  },
+  {
+    "path": "results/calibration_evaluation_20261208/expanding_window_summary.csv",
+    "sha256": "ce8dac6a080f437edb2da2845766345e8102918974ccd3cd1838ac4758af0734"
+  },
+  {
+    "path": "results/calibration_evaluation_20261208/fixed_split_calibrator_parameters.csv",
+    "sha256": "fe20b439169b073e3a76fc54ff50fd448bfc0f70caeeeda1c56b7e8d7cf1f82e"
+  },
+  {
+    "path": "results/calibration_evaluation_20261208/fixed_split_summary.csv",
+    "sha256": "c98eb8096d7403365e888b9029558267ac8cd25d10f738aadd93aae614685cbe"
+  },
+  {
+    "path": "results/calibration_evaluation_20261208/focus_calibration_comparison.png",
+    "sha256": "7f86e9761e0e97d6ad32e4803221d550ebbbeb6b7c48d036ddff572f2ce458d1"
+  },
+  {
+    "path": "results/calibration_evaluation_20261208/focus_country_before_after.csv",
+    "sha256": "a243cf7409693007bd6a5f88c3d9dad9183830a51c90eb94456f67c8a0917d9c"
+  },
+  {
+    "path": "results/calibration_evaluation_20261208/focus_country_month_w2_noise_floor.csv",
+    "sha256": "131e196dce7af6231ee4b383cb98a239fd1ac24c2c713c5c2507ff32b16cd499"
+  },
+  {
+    "path": "results/calibration_evaluation_20261208/focus_pooled_shares.png",
+    "sha256": "db8826684c7f726407bfcce0fcbf227370b2785bcfaed1703b28543098a2fec2"
+  },
+  {
+    "path": "results/calibration_evaluation_20261208/manifest.json",
+    "sha256": "6de3ffd4aba7c5f1240ce78810a49ff3b14978973b24ed1863ac70b2b28bd3d7"
+  },
+  {
+    "path": "results/calibration_evaluation_20261208/paired_month_bootstrap_vs_raw.csv",
+    "sha256": "97b03d72183b830684512da6959bf74da6e50f0a26c97544c73ecab12e00cfa7"
+  },
+  {
+    "path": "results/calibration_evaluation_20261208/quality_checks.csv",
+    "sha256": "117d6c10e9e336086f632bd2e3e8c4e305c871f114a231aae7eb7b47de7d1805"
+  },
+  {
+    "path": "results/distribution_evaluation_20261117/DISTRIBUTION_EVALUATION_REPORT.md",
+    "sha256": "5f4bc1b243c572156bdc234ee0682d6fa549059d3f3c298144fbd941a331b964"
+  },
+  {
+    "path": "results/distribution_evaluation_20261117/SHORT_REPORT.md",
+    "sha256": "4d9181e9edcf4988e5981a746fcd8d80a5fa054444cae24c9446a52a6aa523ac"
+  },
+  {
+    "path": "results/distribution_evaluation_20261117/accuracy_and_distribution.png",
+    "sha256": "1a1246615044c74473b9947e55f4cdd3944d1ccd6274536c58e709e64bfb4132"
+  },
+  {
+    "path": "results/distribution_evaluation_20261117/by_country.csv",
+    "sha256": "2f661255da11496ab3beb818913b8b7a1a84b0195ae028e1901b8c6d52de2c0d"
+  },
+  {
+    "path": "results/distribution_evaluation_20261117/by_country_month.csv",
+    "sha256": "a395257d08107ae0ed546fb6bb7284bf5b30ee331b74ae18d25fad033effe0e0"
+  },
+  {
+    "path": "results/distribution_evaluation_20261117/by_month.csv",
+    "sha256": "361fcc355cfa70bffc8c88fa37d65083cc85a82296d279088d554f19d9e7f38f"
+  },
+  {
+    "path": "results/distribution_evaluation_20261117/configuration_summary.csv",
+    "sha256": "f188b17726ba8d90f0cc8a81fef013ae86b71c9fe79f81a2c0eeb29b6c6c4d4c"
+  },
+  {
+    "path": "results/distribution_evaluation_20261117/manifest.json",
+    "sha256": "7e8a00d97877e061309ab25c165c75a5747da9233ca2915bbea573de3e026cdf"
+  },
+  {
+    "path": "results/distribution_evaluation_20261117/paired_contrasts.csv",
+    "sha256": "7e78fa5e09c223deb46e1c004d242fa058d960916d8ecdc8748301fb7332eea9"
+  },
+  {
+    "path": "results/distribution_evaluation_20261117/pooled.csv",
+    "sha256": "703a73ae18b2801b482833fccfb754e4036179b8b4beb1995543323150bc2395"
+  },
+  {
+    "path": "results/distribution_evaluation_20261117/quality_checks.csv",
+    "sha256": "9b708cf1340cc4f692c50c964885471c6fb075186b383a871a9fa6297fcad017"
+  },
+  {
+    "path": "results/legacy_lag_completion_20261107/all_eight_predictions.csv",
+    "sha256": "aed118b8f2bdd5e485186ad1cbc733321b22e80872721ddbc325024e26fa3af5"
+  },
+  {
+    "path": "results/legacy_lag_completion_20261107/all_eight_summary.csv",
+    "sha256": "0017c01bfe8046b399228a6bd32e042bab881db19b6062378dc31c79d0becefb"
+  },
+  {
+    "path": "results/moments_quantiles_evaluation_20261130/MEETING_BULLETS.txt",
+    "sha256": "2ed86eeb4843806eeba492dffe25503f4cb92ad5b786fce7b296e5ae5a9dc484"
+  },
+  {
+    "path": "results/moments_quantiles_evaluation_20261130/MEETING_REPORT.md",
+    "sha256": "b182a627592a2f8863891de1b5d29a776e6e3feee60fd733d0b1f2cd47c4da67"
+  },
+  {
+    "path": "results/moments_quantiles_evaluation_20261130/by_country.csv",
+    "sha256": "57056a52e60ec3dc4dc59df9e65154fca76481862258c3603616c64983529c84"
+  },
+  {
+    "path": "results/moments_quantiles_evaluation_20261130/by_country_month.csv",
+    "sha256": "bb8d80f15091c2095aebc203a5bf59a78a6b9aa45f30e62db8c7709df146522e"
+  },
+  {
+    "path": "results/moments_quantiles_evaluation_20261130/by_month.csv",
+    "sha256": "62cb6039892c0d3e950934e8947f60b1fdbc7418daa84902054f9f062c7100e4"
+  },
+  {
+    "path": "results/moments_quantiles_evaluation_20261130/configuration_summary.csv",
+    "sha256": "4b27e2633cba0a04197cdba2ea107599fbfadca3cf5478517b3f213215cb775b"
+  },
+  {
+    "path": "results/moments_quantiles_evaluation_20261130/country_distribution_diagnostics.png",
+    "sha256": "a09af47caa31766d2e711dc3e7f5279d6918b8167231731e4b58d808dffc6437"
+  },
+  {
+    "path": "results/moments_quantiles_evaluation_20261130/focus_configuration_country_diagnostics.csv",
+    "sha256": "e1bc57ed1caad0c2ce2648fb5859a788bf7ecfbf45f05292734d310f57047b98"
+  },
+  {
+    "path": "results/moments_quantiles_evaluation_20261130/manifest.json",
+    "sha256": "40b7f2e7e511d681d2b2e1d37072d6e3ec543820e2ec1562b4aa29b732f60b43"
+  },
+  {
+    "path": "results/moments_quantiles_evaluation_20261130/pooled.csv",
+    "sha256": "41b16da8362fdad20b209d72c05720885de70123dc4e054ca95c8432e64eb22d"
+  },
+  {
+    "path": "results/moments_quantiles_evaluation_20261130/quality_checks.csv",
+    "sha256": "165e83b0c5f8671e79b0f1a7694789e9e80104dd533b265fbd3fd7a54d55bf66"
+  },
+  {
+    "path": "results/wasserstein2_evaluation_20261117/WASSERSTEIN2_REPORT.md",
+    "sha256": "4dc0b9429cfeb62d3376148ee102b5612aac1cc0f6dccbb3a402b9a57e4a06a3"
+  },
+  {
+    "path": "results/wasserstein2_evaluation_20261117/by_country.csv",
+    "sha256": "b604c1f97a601a15ee22f323329d11b783140b4f4f2ca1f07dd99b0ee5d8d121"
+  },
+  {
+    "path": "results/wasserstein2_evaluation_20261117/by_country_month.csv",
+    "sha256": "eae4e83de10515a97c7054bd72a16e5455c18c6d9bacb738125f0196be162024"
+  },
+  {
+    "path": "results/wasserstein2_evaluation_20261117/by_month.csv",
+    "sha256": "1e8fefd476bc6d730f7d6c2c70d67408acf64ba146e6939108047e20e26f9618"
+  },
+  {
+    "path": "results/wasserstein2_evaluation_20261117/configuration_summary.csv",
+    "sha256": "135ce9f5e2ea47eb85d1a04b08648f39de16d7436db3d60b9ce51ba3b7cbff68"
+  },
+  {
+    "path": "results/wasserstein2_evaluation_20261117/manifest.json",
+    "sha256": "9b30b9ddacd080a80fa586fc9e7462625d10c03923562c11270655c4820380ba"
+  },
+  {
+    "path": "results/wasserstein2_evaluation_20261117/paired_contrasts.csv",
+    "sha256": "f42e840df86c2494f0f7f6f23bf573bd4b1b3482119c1c1a32e162baae6c0c27"
+  },
+  {
+    "path": "results/wasserstein2_evaluation_20261117/pooled.csv",
+    "sha256": "97923cb50d1ae12279d4d07ded17bee7e5a4be4548f16153a31d1cce0e1144f7"
+  },
+  {
+    "path": "results/wasserstein2_evaluation_20261117/quality_checks.csv",
+    "sha256": "cbb552757ede9e43d4ff45968b9fda3f57281a658cbdf80ea20a51039f6ec497"
+  },
+  {
+    "path": "results/wasserstein2_evaluation_20261117/wasserstein2_comparison.png",
+    "sha256": "01747c78e89448b06d0de84b4719e90bd4f8cbb6fdff6360a06dd4099fa7dab0"
+  },
+  {
+    "path": "scripts/__pycache__/evaluate_distributions_20261117.cpython-313.pyc",
+    "sha256": "39e4e711fdad9c1e3ca973b325209d513522334c7a28a700defcf5b67d589b95"
+  },
+  {
+    "path": "scripts/__pycache__/evaluate_moments_quantiles_20261130.cpython-313.pyc",
+    "sha256": "65c215093c926af23dc136df242a2505a76a582f4a7b47e06c549ec0b7777fc4"
+  },
+  {
+    "path": "scripts/__pycache__/evaluate_wasserstein2_20261117.cpython-313.pyc",
+    "sha256": "d0774194b5d7f343c4ea5c64fe3c5225dcd571e03e15d473926460b520aa9575"
+  },
+  {
+    "path": "scripts/calibrate_distributions_20261208.py",
+    "sha256": "c31c6763ddeb6d90210348d5ae64ec29823865072d9bc7f4b74c83a0e269d89f"
+  },
+  {
+    "path": "scripts/evaluate_distributions_20261117.py",
+    "sha256": "18e24c00117448087d22634c0d6f92a63d181bc356e8087071bca5d57be023af"
+  },
+  {
+    "path": "scripts/evaluate_moments_quantiles_20261130.py",
+    "sha256": "7c61b84b60ae8e4aa6d40920ddac12832354ce4afa8f2ef785400016e2d643e0"
+  },
+  {
+    "path": "scripts/evaluate_wasserstein2_20261117.py",
+    "sha256": "0385eba70c7e36774574716cf30e39dbdab74df8c18d65564e16cc193950a2ba"
+  }
+]

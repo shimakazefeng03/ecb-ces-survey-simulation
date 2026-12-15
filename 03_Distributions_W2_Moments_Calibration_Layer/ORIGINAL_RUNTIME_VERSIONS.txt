@@ -1,0 +1,7 @@
+numpy==2.3.5
+pandas==2.2.3
+scipy==1.18.1
+scikit-learn==1.9.1
+matplotlib==3.11.2
+
+Use original versions if refitting frozen KMeans/Ridge/logistic models. Offline metric recomputation is the default.

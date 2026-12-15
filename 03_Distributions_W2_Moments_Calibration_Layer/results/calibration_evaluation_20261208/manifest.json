@@ -1,0 +1,24 @@
+{
+  "source_sha256": "aed118b8f2bdd5e485186ad1cbc733321b22e80872721ddbc325024e26fa3af5",
+  "split_first_evaluation_month": "2024-09",
+  "calibration_months": [
+    "2022-09",
+    "2024-08"
+  ],
+  "evaluation_months": [
+    "2024-09",
+    "2026-09"
+  ],
+  "expanding_min_train_months": 12,
+  "methods": [
+    "raw",
+    "temperature",
+    "temp+class_bias",
+    "temp+class_bias_by_country",
+    "mnlogit_stacker",
+    "reference_country_climatology"
+  ],
+  "focus": "indicator_lag_raw_history",
+  "labels_used_for_fitting": "calibration months only",
+  "checks_passed": 17
+}

@@ -1,0 +1,7 @@
+comparison,before,after,delta_mean_country_month_w2,fraction_country_months_w2_improved,accuracy_change_pp
+"Legacy: add regime, no history",legacy_raw_no_history,legacy_raw_regime_no_history,0.0009270372294806576,0.45918367346938777,-1.1904761904761973
+"Legacy: add regime, history",old_lag_raw_history,legacy_raw_regime_history,0.0038641299387537466,0.38095238095238093,0.0
+"Updated: add regime, no history",no_history_raw_macro,no_history_raw_macro_regime,-0.0023460357914288034,0.5034013605442177,-1.2244897959183654
+"Updated: add regime, history",indicator_lag_raw_history,indicator_lag_raw_history_regime,0.002525365430865746,0.3945578231292517,-0.03401360544217358
+"Legacy: add history, no regime",legacy_raw_no_history,old_lag_raw_history,-0.02829936177352084,0.6496598639455783,13.367346938775515
+"Updated: add history, no regime",no_history_raw_macro,indicator_lag_raw_history,-0.030141377245553845,0.6530612244897959,13.605442176870753

@@ -1,0 +1,32 @@
+{
+  "source_hashes": {
+    "results/legacy_lag_completion_20261107/all_eight_predictions.csv": "aed118b8f2bdd5e485186ad1cbc733321b22e80872721ddbc325024e26fa3af5",
+    "results/wasserstein2_evaluation_20261117/configuration_summary.csv": "135ce9f5e2ea47eb85d1a04b08648f39de16d7436db3d60b9ce51ba3b7cbff68",
+    "results/wasserstein2_evaluation_20261117/pooled.csv": "97923cb50d1ae12279d4d07ded17bee7e5a4be4548f16153a31d1cce0e1144f7",
+    "results/wasserstein2_evaluation_20261117/by_country.csv": "b604c1f97a601a15ee22f323329d11b783140b4f4f2ca1f07dd99b0ee5d8d121",
+    "results/wasserstein2_evaluation_20261117/by_month.csv": "1e8fefd476bc6d730f7d6c2c70d67408acf64ba146e6939108047e20e26f9618",
+    "results/wasserstein2_evaluation_20261117/by_country_month.csv": "eae4e83de10515a97c7054bd72a16e5455c18c6d9bacb738125f0196be162024"
+  },
+  "support": [
+    1.0,
+    2.0,
+    3.0,
+    4.0,
+    5.0
+  ],
+  "quantiles": [
+    0.1,
+    0.25,
+    0.5,
+    0.75,
+    0.9
+  ],
+  "country_n": 490,
+  "country_month_n": 10,
+  "weighting": "unweighted fixed sample",
+  "kurtosis": "population excess kurtosis",
+  "quantile_method": "inverse CDF, no interpolation",
+  "mode_ties": "set-valued; overlap reported",
+  "source_files_preserved": true,
+  "checks_passed": 8
+}

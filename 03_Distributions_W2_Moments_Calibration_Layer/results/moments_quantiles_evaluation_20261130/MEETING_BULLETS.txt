@@ -1,0 +1,5 @@
+- Extended the eight-configuration evaluation to distributional moments, tied modes and the 10th, 25th, 50th, 75th and 90th percentiles, using all 2,940 frozen observations.
+- For the highest-accuracy configuration, predicted variance exceeds observed variance in 6 of six countries; the average variance ratio is 1.34.
+- In France, the predicted 90th-percentile category is 4 versus an observed category of 3. Mean predictions are also more optimistic than observed in France and Belgium.
+- This is an evaluation extension, not a new predictive model: the best full-sample accuracy remains 63.74%.
+- The next targeted experiment should address the diagnosed probability-shape errors on separate calibration/evaluation periods; EI remains deferred.
