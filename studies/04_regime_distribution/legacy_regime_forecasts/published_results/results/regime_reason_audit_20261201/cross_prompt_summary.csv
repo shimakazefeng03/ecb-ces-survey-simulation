@@ -1,0 +1,8 @@
+dataset,base_arm,other_arm,n,median_summary_cosine,exact_same_summary_share,same_source_set_share
+regime_representations,raw_control,current_description,180,0.1150471121072769,0.0,0.25
+regime_representations,raw_control,current_label,180,0.1666867211461067,0.0,0.8722222222222222
+regime_representations,raw_control,current_memberships,180,0.1071896404027938,0.0,0.2444444444444444
+regime_representations,raw_control,current_numeric,180,0.1160733103752136,0.0,0.4444444444444444
+regime_representations,raw_control,forecast_12m,180,0.1282108426094055,0.0,0.5833333333333334
+regime_representations,raw_control,forecast_6m,180,0.1252468191087246,0.0,0.6388888888888888
+small_pilot,original_with_reasons,revised_with_reasons,180,0.1021738685667514,0.0,0.7833333333333333

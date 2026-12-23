@@ -1,0 +1,162 @@
+[
+  {
+    "path": "english_response_rendering.json",
+    "sha256": "21dcf4915dfa38abf89d32efb4ebc5455b0b8a68b026abe5cd9e2fd5ad2d7550",
+    "bytes": 178
+  },
+  {
+    "path": "experiments/regime_representation_720_20261201/respondent_inputs_no_current_labels.csv",
+    "sha256": "1ce2d4df979ec086f04a080e32bcd66338dc9ea6345a8a787d71c84819a7c8f4",
+    "bytes": 113008
+  },
+  {
+    "path": "experiments/regime_representation_720_20261201/requests.jsonl",
+    "sha256": "477a6919ca2f5618f23a9565ac0fd9b0bf55b5456d164cdd9511522d02acd8f5",
+    "bytes": 18350607
+  },
+  {
+    "path": "experiments/regime_representation_720_20261201/answers.jsonl",
+    "sha256": "1f2a48ac7e877d303794e2fd52174c8b9dde3e37815329917a9b0d8e99a50427",
+    "bytes": 15462803
+  },
+  {
+    "path": "experiments/regime_representation_720_20261201/labels_scoring_only.csv",
+    "sha256": "a07f34cddc8cdcda71cb7cdcc47a879a999e825ae82cac375ca7a911bbb1adcb",
+    "bytes": 20195
+  },
+  {
+    "path": "experiments/regime_representation_720_20261201/protocol.json",
+    "sha256": "a76dd6778f5d49d23ff390db974503aa97c47099aca42e1a464f4804e7c3b909",
+    "bytes": 3974
+  },
+  {
+    "path": "experiments/regime_representation_720_20261201/protocol_lock.json",
+    "sha256": "3bfd31520494443002a0c11e98ca4d0d2a1108d0e1e270a36635cfe4b3e1e9df",
+    "bytes": 387
+  },
+  {
+    "path": "experiments/regime_representation_study_20261201/respondent_inputs_no_current_labels.csv",
+    "sha256": "68fd769b7f51f24c383f1d28deebc3ccf39618296beb25c43ed53ce38ff44038",
+    "bytes": 29366
+  },
+  {
+    "path": "results/regime_representation_720_20261201/old_180_and_new_720_descriptive.csv",
+    "sha256": "b4d34a069563f001e47f12dfd8265a41fad1abfb2e7158e7171b0f08c424071f",
+    "bytes": 1029
+  },
+  {
+    "path": "results/regime_representation_720_20261201/top_changed_with_new_reasons.csv",
+    "sha256": "d7c5b9d0f4426f9471eb48c8af6d6cec031353aab91f8877d276defb064b2bdc",
+    "bytes": 109502
+  },
+  {
+    "path": "results/regime_representation_720_20261201/reason_repetition_examples.csv",
+    "sha256": "6c38788bc7a0d34213f9266db5817f0fb7074cb50215d728e01ce88211110cf1",
+    "bytes": 8971
+  },
+  {
+    "path": "results/regime_representation_720_20261201/representation_metrics.csv",
+    "sha256": "7f7e01b571c13c0d65fa6396a2483bb006ecf5e1e7a921d9325dc8614e23f371",
+    "bytes": 882
+  },
+  {
+    "path": "results/regime_representation_720_20261201/reason_summaries.csv",
+    "sha256": "ee15ba3d5e2664faf73142488dbee1f7ee93af285bdbd6a4a76566bb4d828012",
+    "bytes": 4029190
+  },
+  {
+    "path": "results/regime_representation_720_20261201/quality_checks.csv",
+    "sha256": "b0d350adb71fcdeca94c46306b4a64a6054f452f8a7bd7d30f74fa6d226b5d37",
+    "bytes": 115
+  },
+  {
+    "path": "results/regime_representation_720_20261201/usage.json",
+    "sha256": "3eac0f01ac23187168fb5a87e3cb7862511136b8a5d844269ccc4b95689ea14e",
+    "bytes": 106
+  },
+  {
+    "path": "results/regime_representation_720_20261201/repeated_statements.csv",
+    "sha256": "d3fc8995de7d2223dbfad476af2fae3df9e2e84797901c0ccbfafd161fd60e98",
+    "bytes": 59699
+  },
+  {
+    "path": "results/regime_representation_720_20261201/reason_source_audit.csv",
+    "sha256": "b87c337d213a9f1db647f00226b285323e6f1e10a3cef11e7daae6745c374350",
+    "bytes": 1475
+  },
+  {
+    "path": "results/regime_representation_720_20261201/representation_distributions.csv",
+    "sha256": "cb8c53d8242095d08a3d91d784148732521ebbca0f24b6287552726b8fb957cf",
+    "bytes": 117599
+  },
+  {
+    "path": "results/regime_representation_720_20261201/original_180_history_factor_repeat_rates.csv",
+    "sha256": "23608db192f29dbfd5d9e8d834d0c8c1a03037052a33b89b6f6fdc62f6c3f904",
+    "bytes": 360
+  },
+  {
+    "path": "results/regime_representation_720_20261201/metrics_by_history_availability.csv",
+    "sha256": "e83f7541e80555210509fc1ce3d70af7ec33645f14f58481361aa2f426e7fded",
+    "bytes": 1679
+  },
+  {
+    "path": "results/regime_representation_720_20261201/new_720_repeated_reason_examples.csv",
+    "sha256": "c2d89c7801c7bae9abb5d624271f9ed2a2a5fe883253809d6b6d0aab540807f0",
+    "bytes": 4036
+  },
+  {
+    "path": "results/regime_representation_720_20261201/representation_subgroup_changes.csv",
+    "sha256": "b338311ced75f60769608c17db7b0b58ccbe6db8d306fbf1fd878fa29d080387",
+    "bytes": 37296
+  },
+  {
+    "path": "results/regime_representation_720_20261201/reason_repetition_by_source.csv",
+    "sha256": "7a3c618808d0efa2b1796baab01470eb0c96caaf7fcbc30fa778491c4210c40e",
+    "bytes": 1736
+  },
+  {
+    "path": "results/regime_representation_720_20261201/complete_explanation_uniqueness.csv",
+    "sha256": "59e72d12525208cb8bdef835de92ef8e3394f80d96ccfe6ef70dbf482ec90802",
+    "bytes": 195
+  },
+  {
+    "path": "results/regime_representation_720_20261201/predictions_and_reasons.csv",
+    "sha256": "22b0e9c463e2e3138dddba6bca86692fa2bc33036b24f894d427c3241d735e70",
+    "bytes": 5376315
+  },
+  {
+    "path": "results/regime_representation_720_20261201/representation_individual_changes.csv",
+    "sha256": "f7aa1ab31aaef0288ea3e14dceb86d660344cde6a20e782f4f1bffab2554ccbd",
+    "bytes": 842211
+  },
+  {
+    "path": "results/regime_representation_720_20261201/paired_representation_contrasts.csv",
+    "sha256": "5cf11a08c01d721e34de5cb84363ada4eb7772535a75bd778538ce0fcb7dd305",
+    "bytes": 797
+  },
+  {
+    "path": "results/regime_representation_720_20261201/paired_inference_with_intervals.csv",
+    "sha256": "629335b53698c0c97d7e8f60c7a82b62571a32d67c0c854da53e86b5328e9589",
+    "bytes": 1431
+  },
+  {
+    "path": "results/regime_representation_720_20261201/sample_size_matched_history_repetition.csv",
+    "sha256": "82521f67733e090b1c539c2046d95037d94818e6595c1bd7c708f07272f4a117",
+    "bytes": 785
+  },
+  {
+    "path": "results/regime_representation_study_20261201/representation_metrics.csv",
+    "sha256": "ac614059586be3e5bcc3c02713fea9b8dc2502379802fe339515283f22a04809",
+    "bytes": 873
+  },
+  {
+    "path": "results/regime_representation_study_20261201/reason_summaries.csv",
+    "sha256": "f44964b7851393771d16e90bdfb1c140fab5630fa8e8a3dea68e043634eb3e5c",
+    "bytes": 1007594
+  },
+  {
+    "path": "results/regime_representation_study_20261201/predictions_and_reasons.csv",
+    "sha256": "9d3075c6a7e778426a01caf03c4b61ddb2d50be48c008be02271a1373451af1e",
+    "bytes": 1344124
+  }
+]

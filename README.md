@@ -1,28 +1,39 @@
-# ECB CES 消费者预期模拟
+# ECB CES survey simulation
 
-基于欧洲央行 Consumer Expectations Survey（CES），研究如何利用个人历史回答、宏观经济信息和本地语言模型预测消费者预期。
+Research on predicting individual Consumer Expectations Survey answers and preserving their distributions. Code is grouped into four contribution areas; shared model and data utilities remain in `scripts/`.
 
-[GitHub 协作仓库](https://github.com/shimakazefeng03/ecb-ces-survey-simulation) · [关键结果](reports/KEY_RESULTS.md) · [数据获取](DATA_ACCESS.md) · [参与协作](CONTRIBUTING.md)
+| Part | Lead | Code and scope |
+|---|---|---|
+| [01 Macro indicators](studies/01_macro_indicators/) | Kun Chen | Indicator selection, monthly/quarterly integration, raw/processed macro experiments |
+| [02 Baselines and correlation](studies/02_baselines_correlation/) | Rui Ma | Static/rolling baselines and macro–answer association diagnostics |
+| [03 History windows and EI](studies/03_history_windows_ei/) | Yang Feng | Personal-history window experiments; EI definition remains open |
+| [04 Regime and distribution](studies/04_regime_distribution/) | Yuxin Jin | History integration, regime representations/forecasts, HMM comparisons and distribution evaluation |
 
-## 关键结果
+Rui Ma implemented the calibration layer included in Part 04. The factorial macro/history comparisons use integrated inputs from Kun Chen and Yuxin Jin. Folder leads describe the division of work, not exclusive authorship.
 
-2026 年 1、3、6 月，11 国共 660 条受访者月度记录：
+## Start here
 
-- **个人历史改善预测。** DeepSeek 加入近三期个人回答后，一年期通胀预期 MAE 从 **4.06 降至 2.71** 个百分点，未来财务状况准确率从 **44.2% 提升至 69.8%**。
-- **本地轻量微调有效。** Qwen3.5-4B 使用 1,024 条训练记录进行末层 LoRA，未来财务状况准确率从 **49.4% 提升至 72.9%**；实验在 Apple M3 Pro、18 GiB 内存、MLX Metal 上完成。
-- **简单方法提供有力参照。** 同一财务状况任务中，近三期众数准确率为 **73.3%**；梯度提升模型使用 1,024 条和 94,850 条训练记录时分别为 **70.3%** 和 **75.5%**。
+- [Study index](studies/README.md): entry points, samples and execution requirements.
+- [Data access](docs/DATA_ACCESS.md): official sources and local private-input restoration.
+- [Code provenance](docs/CODE_PROVENANCE.json): original files and source hashes.
+- [Drive inventory](docs/DRIVE_AUDIT.md): download coverage and remaining verification limits.
+- [Directory migration](docs/MIGRATION.md): old-to-new paths.
+- [Key results](reports/KEY_RESULTS.md): the separate 660-record adaptation study; its sample must not be mixed with six-country experiments.
+- [Contributing](docs/CONTRIBUTING.md).
 
-核心对比与实验设置见 [关键结果](reports/KEY_RESULTS.md)，对应数据见 [key_results.csv](reports/key_results.csv)。
+```text
+studies/01_macro_indicators/       Kun Chen: macro inputs and tests
+studies/02_baselines_correlation/  Rui Ma: baselines and correlation
+studies/03_history_windows_ei/     Yang Feng: history windows and EI
+studies/04_regime_distribution/    Yuxin Jin: regimes and distributions
+scripts/                         Shared DeepSeek, Qwen and data utilities
+experiments/ces_mps/              Separate adaptation experiments
+reports/                         Selected aggregate results
+sources/                         Official download links and checksums
+docs/                            Access, contribution and migration documentation
+tools/                           Repository validation
+```
 
-## 项目结构
-
-| 路径 | 内容 |
-|---|---|
-| `reports/` | 精选结果与核心指标 |
-| `scripts/` | 已完成研究的数据处理、API 实验、MLX 微调与分析代码 |
-| `experiments/ces_mps/` | 正在开发的 PyTorch MPS 后续实验 |
-| `sources/` | 官方数据链接与文件校验记录 |
-
-后续实验围绕宏观因子、回答变化、长历史摘要、多模型组合和本地微调展开，实验安排见 [PROTOCOL.md](experiments/ces_mps/PROTOCOL.md)。
+Run `python tools/verify_layout.py` to check code syntax, notebook outputs, local documentation links and publication boundaries. It makes no model/API calls. Module README files distinguish viewing included aggregates from recomputation requiring private inputs. Historical notebook paths and model names are retained where needed for reproduction; raw Drive downloads stay outside this public repository.
 
 This paper uses data from the ECB Consumer Expectations Survey. Source: ECB Consumer Expectations Survey.

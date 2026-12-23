@@ -1,0 +1,970 @@
+{
+  "date": "2026-12-23",
+  "base": "origin/main at cb6da18",
+  "notes": [
+    "New notebooks have no saved outputs.",
+    "Respondent-level predictions, raw responses, spreadsheets and report PDFs remain local.",
+    "Copied source hashes identify pre-edit files; notebook cleaning and path-only adaptations can change published file hashes."
+  ],
+  "files": [
+    {
+      "path": "studies/04_regime_distribution/distribution_calibration/ORIGINAL_RUNTIME_VERSIONS.txt",
+      "owner": "Rui Ma (calibration implementation); Yuxin Jin (distribution evaluation)",
+      "origin": "github_exports/main_organized_20261214/studies/03_distribution_calibration/ORIGINAL_RUNTIME_VERSIONS.txt",
+      "kind": "source",
+      "source_sha256": "ffc6b6559361ce60c7577e04dfce47c5c33bada839c2b4dee2f48dc9e43284c0"
+    },
+    {
+      "path": "studies/04_regime_distribution/distribution_calibration/README.md",
+      "owner": "Rui Ma (calibration implementation); Yuxin Jin (distribution evaluation)",
+      "origin": "github_exports/main_organized_20261214/studies/03_distribution_calibration/README.md",
+      "kind": "source",
+      "source_sha256": "d197ed1bb0c12b47f787400bf6e68f99e46e9c675be9d85eb8c875cb08252d86"
+    },
+    {
+      "path": "studies/04_regime_distribution/distribution_calibration/distribution_calibration.ipynb",
+      "owner": "Rui Ma (calibration implementation); Yuxin Jin (distribution evaluation)",
+      "origin": "github_exports/main_organized_20261214/studies/03_distribution_calibration/distribution_calibration.ipynb",
+      "kind": "source",
+      "source_sha256": "feb29e6d7b954746215e68f89afb53a2864fae9c06766e02549055d25839f0d7"
+    },
+    {
+      "path": "studies/04_regime_distribution/distribution_calibration/requirements.txt",
+      "owner": "Rui Ma (calibration implementation); Yuxin Jin (distribution evaluation)",
+      "origin": "github_exports/main_organized_20261214/studies/03_distribution_calibration/requirements.txt",
+      "kind": "source",
+      "source_sha256": "c2cf59d0ecd5d9dbfd0c0deccd437fe60f36c1434ae60968791980e5dbc49fbd"
+    },
+    {
+      "path": "studies/04_regime_distribution/distribution_calibration/results/calibration_evaluation_20261208/CALIBRATION_REPORT.md",
+      "owner": "Rui Ma (calibration implementation); Yuxin Jin (distribution evaluation)",
+      "origin": "github_exports/main_organized_20261214/studies/03_distribution_calibration/results/calibration_evaluation_20261208/CALIBRATION_REPORT.md",
+      "kind": "source",
+      "source_sha256": "dfdb5ea9b76d35ed4c011d26e3670600aadbb1a5929704e3cfb48d68529e7917"
+    },
+    {
+      "path": "studies/04_regime_distribution/distribution_calibration/results/calibration_evaluation_20261208/expanding_window_summary.csv",
+      "owner": "Rui Ma (calibration implementation); Yuxin Jin (distribution evaluation)",
+      "origin": "github_exports/main_organized_20261214/studies/03_distribution_calibration/results/calibration_evaluation_20261208/expanding_window_summary.csv",
+      "kind": "source",
+      "source_sha256": "ce8dac6a080f437edb2da2845766345e8102918974ccd3cd1838ac4758af0734"
+    },
+    {
+      "path": "studies/04_regime_distribution/distribution_calibration/results/calibration_evaluation_20261208/fixed_split_calibrator_parameters.csv",
+      "owner": "Rui Ma (calibration implementation); Yuxin Jin (distribution evaluation)",
+      "origin": "github_exports/main_organized_20261214/studies/03_distribution_calibration/results/calibration_evaluation_20261208/fixed_split_calibrator_parameters.csv",
+      "kind": "source",
+      "source_sha256": "fe20b439169b073e3a76fc54ff50fd448bfc0f70caeeeda1c56b7e8d7cf1f82e"
+    },
+    {
+      "path": "studies/04_regime_distribution/distribution_calibration/results/calibration_evaluation_20261208/fixed_split_summary.csv",
+      "owner": "Rui Ma (calibration implementation); Yuxin Jin (distribution evaluation)",
+      "origin": "github_exports/main_organized_20261214/studies/03_distribution_calibration/results/calibration_evaluation_20261208/fixed_split_summary.csv",
+      "kind": "source",
+      "source_sha256": "c98eb8096d7403365e888b9029558267ac8cd25d10f738aadd93aae614685cbe"
+    },
+    {
+      "path": "studies/04_regime_distribution/distribution_calibration/results/calibration_evaluation_20261208/focus_calibration_comparison.png",
+      "owner": "Rui Ma (calibration implementation); Yuxin Jin (distribution evaluation)",
+      "origin": "github_exports/main_organized_20261214/studies/03_distribution_calibration/results/calibration_evaluation_20261208/focus_calibration_comparison.png",
+      "kind": "source",
+      "source_sha256": "7f86e9761e0e97d6ad32e4803221d550ebbbeb6b7c48d036ddff572f2ce458d1"
+    },
+    {
+      "path": "studies/04_regime_distribution/distribution_calibration/results/calibration_evaluation_20261208/focus_country_before_after.csv",
+      "owner": "Rui Ma (calibration implementation); Yuxin Jin (distribution evaluation)",
+      "origin": "github_exports/main_organized_20261214/studies/03_distribution_calibration/results/calibration_evaluation_20261208/focus_country_before_after.csv",
+      "kind": "source",
+      "source_sha256": "a243cf7409693007bd6a5f88c3d9dad9183830a51c90eb94456f67c8a0917d9c"
+    },
+    {
+      "path": "studies/04_regime_distribution/distribution_calibration/results/calibration_evaluation_20261208/focus_country_month_w2_noise_floor.csv",
+      "owner": "Rui Ma (calibration implementation); Yuxin Jin (distribution evaluation)",
+      "origin": "github_exports/main_organized_20261214/studies/03_distribution_calibration/results/calibration_evaluation_20261208/focus_country_month_w2_noise_floor.csv",
+      "kind": "source",
+      "source_sha256": "131e196dce7af6231ee4b383cb98a239fd1ac24c2c713c5c2507ff32b16cd499"
+    },
+    {
+      "path": "studies/04_regime_distribution/distribution_calibration/results/calibration_evaluation_20261208/focus_pooled_shares.png",
+      "owner": "Rui Ma (calibration implementation); Yuxin Jin (distribution evaluation)",
+      "origin": "github_exports/main_organized_20261214/studies/03_distribution_calibration/results/calibration_evaluation_20261208/focus_pooled_shares.png",
+      "kind": "source",
+      "source_sha256": "db8826684c7f726407bfcce0fcbf227370b2785bcfaed1703b28543098a2fec2"
+    },
+    {
+      "path": "studies/04_regime_distribution/distribution_calibration/results/calibration_evaluation_20261208/manifest.json",
+      "owner": "Rui Ma (calibration implementation); Yuxin Jin (distribution evaluation)",
+      "origin": "github_exports/main_organized_20261214/studies/03_distribution_calibration/results/calibration_evaluation_20261208/manifest.json",
+      "kind": "source",
+      "source_sha256": "6de3ffd4aba7c5f1240ce78810a49ff3b14978973b24ed1863ac70b2b28bd3d7"
+    },
+    {
+      "path": "studies/04_regime_distribution/distribution_calibration/results/calibration_evaluation_20261208/paired_month_bootstrap_vs_raw.csv",
+      "owner": "Rui Ma (calibration implementation); Yuxin Jin (distribution evaluation)",
+      "origin": "github_exports/main_organized_20261214/studies/03_distribution_calibration/results/calibration_evaluation_20261208/paired_month_bootstrap_vs_raw.csv",
+      "kind": "source",
+      "source_sha256": "97b03d72183b830684512da6959bf74da6e50f0a26c97544c73ecab12e00cfa7"
+    },
+    {
+      "path": "studies/04_regime_distribution/distribution_calibration/results/calibration_evaluation_20261208/quality_checks.csv",
+      "owner": "Rui Ma (calibration implementation); Yuxin Jin (distribution evaluation)",
+      "origin": "github_exports/main_organized_20261214/studies/03_distribution_calibration/results/calibration_evaluation_20261208/quality_checks.csv",
+      "kind": "source",
+      "source_sha256": "117d6c10e9e336086f632bd2e3e8c4e305c871f114a231aae7eb7b47de7d1805"
+    },
+    {
+      "path": "studies/04_regime_distribution/distribution_calibration/results/distribution_evaluation_20261117/DISTRIBUTION_EVALUATION_REPORT.md",
+      "owner": "Rui Ma (calibration implementation); Yuxin Jin (distribution evaluation)",
+      "origin": "github_exports/main_organized_20261214/studies/03_distribution_calibration/results/distribution_evaluation_20261117/DISTRIBUTION_EVALUATION_REPORT.md",
+      "kind": "source",
+      "source_sha256": "5f4bc1b243c572156bdc234ee0682d6fa549059d3f3c298144fbd941a331b964"
+    },
+    {
+      "path": "studies/04_regime_distribution/distribution_calibration/results/distribution_evaluation_20261117/SHORT_REPORT.md",
+      "owner": "Rui Ma (calibration implementation); Yuxin Jin (distribution evaluation)",
+      "origin": "github_exports/main_organized_20261214/studies/03_distribution_calibration/results/distribution_evaluation_20261117/SHORT_REPORT.md",
+      "kind": "source",
+      "source_sha256": "4d9181e9edcf4988e5981a746fcd8d80a5fa054444cae24c9446a52a6aa523ac"
+    },
+    {
+      "path": "studies/04_regime_distribution/distribution_calibration/results/distribution_evaluation_20261117/accuracy_and_distribution.png",
+      "owner": "Rui Ma (calibration implementation); Yuxin Jin (distribution evaluation)",
+      "origin": "github_exports/main_organized_20261214/studies/03_distribution_calibration/results/distribution_evaluation_20261117/accuracy_and_distribution.png",
+      "kind": "source",
+      "source_sha256": "1a1246615044c74473b9947e55f4cdd3944d1ccd6274536c58e709e64bfb4132"
+    },
+    {
+      "path": "studies/04_regime_distribution/distribution_calibration/results/distribution_evaluation_20261117/by_country.csv",
+      "owner": "Rui Ma (calibration implementation); Yuxin Jin (distribution evaluation)",
+      "origin": "github_exports/main_organized_20261214/studies/03_distribution_calibration/results/distribution_evaluation_20261117/by_country.csv",
+      "kind": "source",
+      "source_sha256": "2f661255da11496ab3beb818913b8b7a1a84b0195ae028e1901b8c6d52de2c0d"
+    },
+    {
+      "path": "studies/04_regime_distribution/distribution_calibration/results/distribution_evaluation_20261117/by_country_month.csv",
+      "owner": "Rui Ma (calibration implementation); Yuxin Jin (distribution evaluation)",
+      "origin": "github_exports/main_organized_20261214/studies/03_distribution_calibration/results/distribution_evaluation_20261117/by_country_month.csv",
+      "kind": "source",
+      "source_sha256": "a395257d08107ae0ed546fb6bb7284bf5b30ee331b74ae18d25fad033effe0e0"
+    },
+    {
+      "path": "studies/04_regime_distribution/distribution_calibration/results/distribution_evaluation_20261117/by_month.csv",
+      "owner": "Rui Ma (calibration implementation); Yuxin Jin (distribution evaluation)",
+      "origin": "github_exports/main_organized_20261214/studies/03_distribution_calibration/results/distribution_evaluation_20261117/by_month.csv",
+      "kind": "source",
+      "source_sha256": "361fcc355cfa70bffc8c88fa37d65083cc85a82296d279088d554f19d9e7f38f"
+    },
+    {
+      "path": "studies/04_regime_distribution/distribution_calibration/results/distribution_evaluation_20261117/configuration_summary.csv",
+      "owner": "Rui Ma (calibration implementation); Yuxin Jin (distribution evaluation)",
+      "origin": "github_exports/main_organized_20261214/studies/03_distribution_calibration/results/distribution_evaluation_20261117/configuration_summary.csv",
+      "kind": "source",
+      "source_sha256": "f188b17726ba8d90f0cc8a81fef013ae86b71c9fe79f81a2c0eeb29b6c6c4d4c"
+    },
+    {
+      "path": "studies/04_regime_distribution/distribution_calibration/results/distribution_evaluation_20261117/manifest.json",
+      "owner": "Rui Ma (calibration implementation); Yuxin Jin (distribution evaluation)",
+      "origin": "github_exports/main_organized_20261214/studies/03_distribution_calibration/results/distribution_evaluation_20261117/manifest.json",
+      "kind": "source",
+      "source_sha256": "7e8a00d97877e061309ab25c165c75a5747da9233ca2915bbea573de3e026cdf"
+    },
+    {
+      "path": "studies/04_regime_distribution/distribution_calibration/results/distribution_evaluation_20261117/paired_contrasts.csv",
+      "owner": "Rui Ma (calibration implementation); Yuxin Jin (distribution evaluation)",
+      "origin": "github_exports/main_organized_20261214/studies/03_distribution_calibration/results/distribution_evaluation_20261117/paired_contrasts.csv",
+      "kind": "source",
+      "source_sha256": "7e78fa5e09c223deb46e1c004d242fa058d960916d8ecdc8748301fb7332eea9"
+    },
+    {
+      "path": "studies/04_regime_distribution/distribution_calibration/results/distribution_evaluation_20261117/pooled.csv",
+      "owner": "Rui Ma (calibration implementation); Yuxin Jin (distribution evaluation)",
+      "origin": "github_exports/main_organized_20261214/studies/03_distribution_calibration/results/distribution_evaluation_20261117/pooled.csv",
+      "kind": "source",
+      "source_sha256": "703a73ae18b2801b482833fccfb754e4036179b8b4beb1995543323150bc2395"
+    },
+    {
+      "path": "studies/04_regime_distribution/distribution_calibration/results/distribution_evaluation_20261117/quality_checks.csv",
+      "owner": "Rui Ma (calibration implementation); Yuxin Jin (distribution evaluation)",
+      "origin": "github_exports/main_organized_20261214/studies/03_distribution_calibration/results/distribution_evaluation_20261117/quality_checks.csv",
+      "kind": "source",
+      "source_sha256": "9b708cf1340cc4f692c50c964885471c6fb075186b383a871a9fa6297fcad017"
+    },
+    {
+      "path": "studies/04_regime_distribution/distribution_calibration/results/legacy_lag_completion_20261107/all_eight_summary.csv",
+      "owner": "Rui Ma (calibration implementation); Yuxin Jin (distribution evaluation)",
+      "origin": "github_exports/main_organized_20261214/studies/03_distribution_calibration/results/legacy_lag_completion_20261107/all_eight_summary.csv",
+      "kind": "source",
+      "source_sha256": "0017c01bfe8046b399228a6bd32e042bab881db19b6062378dc31c79d0becefb"
+    },
+    {
+      "path": "studies/04_regime_distribution/distribution_calibration/results/moments_quantiles_evaluation_20261130/MEETING_BULLETS.txt",
+      "owner": "Rui Ma (calibration implementation); Yuxin Jin (distribution evaluation)",
+      "origin": "github_exports/main_organized_20261214/studies/03_distribution_calibration/results/moments_quantiles_evaluation_20261130/MEETING_BULLETS.txt",
+      "kind": "source",
+      "source_sha256": "2ed86eeb4843806eeba492dffe25503f4cb92ad5b786fce7b296e5ae5a9dc484"
+    },
+    {
+      "path": "studies/04_regime_distribution/distribution_calibration/results/moments_quantiles_evaluation_20261130/MEETING_REPORT.md",
+      "owner": "Rui Ma (calibration implementation); Yuxin Jin (distribution evaluation)",
+      "origin": "github_exports/main_organized_20261214/studies/03_distribution_calibration/results/moments_quantiles_evaluation_20261130/MEETING_REPORT.md",
+      "kind": "source",
+      "source_sha256": "b182a627592a2f8863891de1b5d29a776e6e3feee60fd733d0b1f2cd47c4da67"
+    },
+    {
+      "path": "studies/04_regime_distribution/distribution_calibration/results/moments_quantiles_evaluation_20261130/by_country.csv",
+      "owner": "Rui Ma (calibration implementation); Yuxin Jin (distribution evaluation)",
+      "origin": "github_exports/main_organized_20261214/studies/03_distribution_calibration/results/moments_quantiles_evaluation_20261130/by_country.csv",
+      "kind": "source",
+      "source_sha256": "57056a52e60ec3dc4dc59df9e65154fca76481862258c3603616c64983529c84"
+    },
+    {
+      "path": "studies/04_regime_distribution/distribution_calibration/results/moments_quantiles_evaluation_20261130/by_country_month.csv",
+      "owner": "Rui Ma (calibration implementation); Yuxin Jin (distribution evaluation)",
+      "origin": "github_exports/main_organized_20261214/studies/03_distribution_calibration/results/moments_quantiles_evaluation_20261130/by_country_month.csv",
+      "kind": "source",
+      "source_sha256": "bb8d80f15091c2095aebc203a5bf59a78a6b9aa45f30e62db8c7709df146522e"
+    },
+    {
+      "path": "studies/04_regime_distribution/distribution_calibration/results/moments_quantiles_evaluation_20261130/by_month.csv",
+      "owner": "Rui Ma (calibration implementation); Yuxin Jin (distribution evaluation)",
+      "origin": "github_exports/main_organized_20261214/studies/03_distribution_calibration/results/moments_quantiles_evaluation_20261130/by_month.csv",
+      "kind": "source",
+      "source_sha256": "62cb6039892c0d3e950934e8947f60b1fdbc7418daa84902054f9f062c7100e4"
+    },
+    {
+      "path": "studies/04_regime_distribution/distribution_calibration/results/moments_quantiles_evaluation_20261130/configuration_summary.csv",
+      "owner": "Rui Ma (calibration implementation); Yuxin Jin (distribution evaluation)",
+      "origin": "github_exports/main_organized_20261214/studies/03_distribution_calibration/results/moments_quantiles_evaluation_20261130/configuration_summary.csv",
+      "kind": "source",
+      "source_sha256": "4b27e2633cba0a04197cdba2ea107599fbfadca3cf5478517b3f213215cb775b"
+    },
+    {
+      "path": "studies/04_regime_distribution/distribution_calibration/results/moments_quantiles_evaluation_20261130/country_distribution_diagnostics.png",
+      "owner": "Rui Ma (calibration implementation); Yuxin Jin (distribution evaluation)",
+      "origin": "github_exports/main_organized_20261214/studies/03_distribution_calibration/results/moments_quantiles_evaluation_20261130/country_distribution_diagnostics.png",
+      "kind": "source",
+      "source_sha256": "a09af47caa31766d2e711dc3e7f5279d6918b8167231731e4b58d808dffc6437"
+    },
+    {
+      "path": "studies/04_regime_distribution/distribution_calibration/results/moments_quantiles_evaluation_20261130/focus_configuration_country_diagnostics.csv",
+      "owner": "Rui Ma (calibration implementation); Yuxin Jin (distribution evaluation)",
+      "origin": "github_exports/main_organized_20261214/studies/03_distribution_calibration/results/moments_quantiles_evaluation_20261130/focus_configuration_country_diagnostics.csv",
+      "kind": "source",
+      "source_sha256": "e1bc57ed1caad0c2ce2648fb5859a788bf7ecfbf45f05292734d310f57047b98"
+    },
+    {
+      "path": "studies/04_regime_distribution/distribution_calibration/results/moments_quantiles_evaluation_20261130/manifest.json",
+      "owner": "Rui Ma (calibration implementation); Yuxin Jin (distribution evaluation)",
+      "origin": "github_exports/main_organized_20261214/studies/03_distribution_calibration/results/moments_quantiles_evaluation_20261130/manifest.json",
+      "kind": "source",
+      "source_sha256": "40b7f2e7e511d681d2b2e1d37072d6e3ec543820e2ec1562b4aa29b732f60b43"
+    },
+    {
+      "path": "studies/04_regime_distribution/distribution_calibration/results/moments_quantiles_evaluation_20261130/pooled.csv",
+      "owner": "Rui Ma (calibration implementation); Yuxin Jin (distribution evaluation)",
+      "origin": "github_exports/main_organized_20261214/studies/03_distribution_calibration/results/moments_quantiles_evaluation_20261130/pooled.csv",
+      "kind": "source",
+      "source_sha256": "41b16da8362fdad20b209d72c05720885de70123dc4e054ca95c8432e64eb22d"
+    },
+    {
+      "path": "studies/04_regime_distribution/distribution_calibration/results/moments_quantiles_evaluation_20261130/quality_checks.csv",
+      "owner": "Rui Ma (calibration implementation); Yuxin Jin (distribution evaluation)",
+      "origin": "github_exports/main_organized_20261214/studies/03_distribution_calibration/results/moments_quantiles_evaluation_20261130/quality_checks.csv",
+      "kind": "source",
+      "source_sha256": "165e83b0c5f8671e79b0f1a7694789e9e80104dd533b265fbd3fd7a54d55bf66"
+    },
+    {
+      "path": "studies/04_regime_distribution/distribution_calibration/results/wasserstein2_evaluation_20261117/WASSERSTEIN2_REPORT.md",
+      "owner": "Rui Ma (calibration implementation); Yuxin Jin (distribution evaluation)",
+      "origin": "github_exports/main_organized_20261214/studies/03_distribution_calibration/results/wasserstein2_evaluation_20261117/WASSERSTEIN2_REPORT.md",
+      "kind": "source",
+      "source_sha256": "4dc0b9429cfeb62d3376148ee102b5612aac1cc0f6dccbb3a402b9a57e4a06a3"
+    },
+    {
+      "path": "studies/04_regime_distribution/distribution_calibration/results/wasserstein2_evaluation_20261117/by_country.csv",
+      "owner": "Rui Ma (calibration implementation); Yuxin Jin (distribution evaluation)",
+      "origin": "github_exports/main_organized_20261214/studies/03_distribution_calibration/results/wasserstein2_evaluation_20261117/by_country.csv",
+      "kind": "source",
+      "source_sha256": "b604c1f97a601a15ee22f323329d11b783140b4f4f2ca1f07dd99b0ee5d8d121"
+    },
+    {
+      "path": "studies/04_regime_distribution/distribution_calibration/results/wasserstein2_evaluation_20261117/by_country_month.csv",
+      "owner": "Rui Ma (calibration implementation); Yuxin Jin (distribution evaluation)",
+      "origin": "github_exports/main_organized_20261214/studies/03_distribution_calibration/results/wasserstein2_evaluation_20261117/by_country_month.csv",
+      "kind": "source",
+      "source_sha256": "eae4e83de10515a97c7054bd72a16e5455c18c6d9bacb738125f0196be162024"
+    },
+    {
+      "path": "studies/04_regime_distribution/distribution_calibration/results/wasserstein2_evaluation_20261117/by_month.csv",
+      "owner": "Rui Ma (calibration implementation); Yuxin Jin (distribution evaluation)",
+      "origin": "github_exports/main_organized_20261214/studies/03_distribution_calibration/results/wasserstein2_evaluation_20261117/by_month.csv",
+      "kind": "source",
+      "source_sha256": "1e8fefd476bc6d730f7d6c2c70d67408acf64ba146e6939108047e20e26f9618"
+    },
+    {
+      "path": "studies/04_regime_distribution/distribution_calibration/results/wasserstein2_evaluation_20261117/configuration_summary.csv",
+      "owner": "Rui Ma (calibration implementation); Yuxin Jin (distribution evaluation)",
+      "origin": "github_exports/main_organized_20261214/studies/03_distribution_calibration/results/wasserstein2_evaluation_20261117/configuration_summary.csv",
+      "kind": "source",
+      "source_sha256": "135ce9f5e2ea47eb85d1a04b08648f39de16d7436db3d60b9ce51ba3b7cbff68"
+    },
+    {
+      "path": "studies/04_regime_distribution/distribution_calibration/results/wasserstein2_evaluation_20261117/manifest.json",
+      "owner": "Rui Ma (calibration implementation); Yuxin Jin (distribution evaluation)",
+      "origin": "github_exports/main_organized_20261214/studies/03_distribution_calibration/results/wasserstein2_evaluation_20261117/manifest.json",
+      "kind": "source",
+      "source_sha256": "9b30b9ddacd080a80fa586fc9e7462625d10c03923562c11270655c4820380ba"
+    },
+    {
+      "path": "studies/04_regime_distribution/distribution_calibration/results/wasserstein2_evaluation_20261117/paired_contrasts.csv",
+      "owner": "Rui Ma (calibration implementation); Yuxin Jin (distribution evaluation)",
+      "origin": "github_exports/main_organized_20261214/studies/03_distribution_calibration/results/wasserstein2_evaluation_20261117/paired_contrasts.csv",
+      "kind": "source",
+      "source_sha256": "f42e840df86c2494f0f7f6f23bf573bd4b1b3482119c1c1a32e162baae6c0c27"
+    },
+    {
+      "path": "studies/04_regime_distribution/distribution_calibration/results/wasserstein2_evaluation_20261117/pooled.csv",
+      "owner": "Rui Ma (calibration implementation); Yuxin Jin (distribution evaluation)",
+      "origin": "github_exports/main_organized_20261214/studies/03_distribution_calibration/results/wasserstein2_evaluation_20261117/pooled.csv",
+      "kind": "source",
+      "source_sha256": "97923cb50d1ae12279d4d07ded17bee7e5a4be4548f16153a31d1cce0e1144f7"
+    },
+    {
+      "path": "studies/04_regime_distribution/distribution_calibration/results/wasserstein2_evaluation_20261117/quality_checks.csv",
+      "owner": "Rui Ma (calibration implementation); Yuxin Jin (distribution evaluation)",
+      "origin": "github_exports/main_organized_20261214/studies/03_distribution_calibration/results/wasserstein2_evaluation_20261117/quality_checks.csv",
+      "kind": "source",
+      "source_sha256": "cbb552757ede9e43d4ff45968b9fda3f57281a658cbdf80ea20a51039f6ec497"
+    },
+    {
+      "path": "studies/04_regime_distribution/distribution_calibration/results/wasserstein2_evaluation_20261117/wasserstein2_comparison.png",
+      "owner": "Rui Ma (calibration implementation); Yuxin Jin (distribution evaluation)",
+      "origin": "github_exports/main_organized_20261214/studies/03_distribution_calibration/results/wasserstein2_evaluation_20261117/wasserstein2_comparison.png",
+      "kind": "source",
+      "source_sha256": "01747c78e89448b06d0de84b4719e90bd4f8cbb6fdff6360a06dd4099fa7dab0"
+    },
+    {
+      "path": "studies/04_regime_distribution/distribution_calibration/scripts/calibrate_distributions_20261208.py",
+      "owner": "Rui Ma (calibration implementation); Yuxin Jin (distribution evaluation)",
+      "origin": "github_exports/main_organized_20261214/studies/03_distribution_calibration/scripts/calibrate_distributions_20261208.py",
+      "kind": "source",
+      "source_sha256": "c31c6763ddeb6d90210348d5ae64ec29823865072d9bc7f4b74c83a0e269d89f"
+    },
+    {
+      "path": "studies/04_regime_distribution/distribution_calibration/scripts/evaluate_distributions_20261117.py",
+      "owner": "Rui Ma (calibration implementation); Yuxin Jin (distribution evaluation)",
+      "origin": "github_exports/main_organized_20261214/studies/03_distribution_calibration/scripts/evaluate_distributions_20261117.py",
+      "kind": "source",
+      "source_sha256": "18e24c00117448087d22634c0d6f92a63d181bc356e8087071bca5d57be023af"
+    },
+    {
+      "path": "studies/04_regime_distribution/distribution_calibration/scripts/evaluate_moments_quantiles_20261130.py",
+      "owner": "Rui Ma (calibration implementation); Yuxin Jin (distribution evaluation)",
+      "origin": "github_exports/main_organized_20261214/studies/03_distribution_calibration/scripts/evaluate_moments_quantiles_20261130.py",
+      "kind": "source",
+      "source_sha256": "7c61b84b60ae8e4aa6d40920ddac12832354ce4afa8f2ef785400016e2d643e0"
+    },
+    {
+      "path": "studies/04_regime_distribution/distribution_calibration/scripts/evaluate_wasserstein2_20261117.py",
+      "owner": "Rui Ma (calibration implementation); Yuxin Jin (distribution evaluation)",
+      "origin": "github_exports/main_organized_20261214/studies/03_distribution_calibration/scripts/evaluate_wasserstein2_20261117.py",
+      "kind": "source",
+      "source_sha256": "0385eba70c7e36774574716cf30e39dbdab74df8c18d65564e16cc193950a2ba"
+    },
+    {
+      "path": "studies/01_macro_indicators/notebooks/raw_macro_history.ipynb",
+      "owner": "Kun Chen",
+      "origin": "data/team_drive_snapshot_20261223/code_notebook/six_country_persona_raw_macro_history (1).ipynb",
+      "kind": "Drive notebook; outputs removed for publication",
+      "source_sha256": "ab2f4ab2921ebfa405c9cf09c077272bc6472edea294a805091038781c36b07c"
+    },
+    {
+      "path": "studies/01_macro_indicators/notebooks/processed_macro.ipynb",
+      "owner": "Kun Chen",
+      "origin": "data/team_drive_snapshot_20261223/code_notebook/six_country_persona_processed_macro_claude_haiku_5_5 (1).ipynb",
+      "kind": "Drive notebook; outputs removed for publication",
+      "source_sha256": "cac4449d78f8304c373b007eef1f0cfa71162421bb94f778d8e93bb8f865227a"
+    },
+    {
+      "path": "studies/02_baselines_correlation/notebooks/rolling_baseline.ipynb",
+      "owner": "Rui Ma",
+      "origin": "data/team_drive_snapshot_20261223/code_notebook/six_country_static_baseline_w_rolling_window.ipynb",
+      "kind": "Drive notebook; outputs removed for publication",
+      "source_sha256": "18b763493d527da6905fd015e861d0e2a1892035caf7bfb7cf2ef73e8e0722dc"
+    },
+    {
+      "path": "studies/02_baselines_correlation/notebooks/macro_vs_c3110_regressions.ipynb",
+      "owner": "Rui Ma",
+      "origin": "data/team_drive_snapshot_20261223/code_notebook/macro_vs_c3110_regressions.ipynb",
+      "kind": "Drive notebook; outputs removed for publication",
+      "source_sha256": "43fbe818c3a32b54dc421a0773ef64531976dd111e9e2a1f9f6b88afd7b64264"
+    },
+    {
+      "path": "studies/01_macro_indicators/factorial_comparison/01_Eight_Configurations_Reference.ipynb",
+      "owner": "Yuxin Jin; macro inputs Kun Chen",
+      "origin": "github_exports/ecb-ces-survey-simulation/macro_regime_evaluation/studies/01_Eight_Configurations_Reference/01_Eight_Configurations_Reference.ipynb",
+      "kind": "source",
+      "source_sha256": "4e2faa0f07236302f74146b91e10db7907c44116c318fc739feed0cea1204087"
+    },
+    {
+      "path": "studies/01_macro_indicators/factorial_comparison/README.md",
+      "owner": "Yuxin Jin; macro inputs Kun Chen",
+      "origin": "github_exports/ecb-ces-survey-simulation/macro_regime_evaluation/studies/01_Eight_Configurations_Reference/README.md",
+      "kind": "source",
+      "source_sha256": "09a41751ebf9fde52ab6278b077b9f17a09ba7b5e38935e2e838a78926010cdd"
+    },
+    {
+      "path": "studies/01_macro_indicators/factorial_comparison/experiments/fixed_lag_regime_20261107/regime_pipeline.py",
+      "owner": "Yuxin Jin; macro inputs Kun Chen",
+      "origin": "github_exports/ecb-ces-survey-simulation/macro_regime_evaluation/studies/01_Eight_Configurations_Reference/experiments/fixed_lag_regime_20261107/regime_pipeline.py",
+      "kind": "source",
+      "source_sha256": "1f5a57ce57f21b51f28a4bc5c99208daad313a33959f72752ce94feaa22bb4a8"
+    },
+    {
+      "path": "studies/01_macro_indicators/factorial_comparison/experiments/indicator_lag_no_history_20261107/run_no_history.py",
+      "owner": "Yuxin Jin; macro inputs Kun Chen",
+      "origin": "github_exports/ecb-ces-survey-simulation/macro_regime_evaluation/studies/01_Eight_Configurations_Reference/experiments/indicator_lag_no_history_20261107/run_no_history.py",
+      "kind": "source",
+      "source_sha256": "b31723f2f34adf7c624427bb38f5c156b038d3ee2871c616baecb530c52bbb4d"
+    },
+    {
+      "path": "studies/01_macro_indicators/factorial_comparison/experiments/indicator_lag_v2_20261107/expand_verified_calendar.py",
+      "owner": "Yuxin Jin; macro inputs Kun Chen",
+      "origin": "github_exports/ecb-ces-survey-simulation/macro_regime_evaluation/studies/01_Eight_Configurations_Reference/experiments/indicator_lag_v2_20261107/expand_verified_calendar.py",
+      "kind": "source",
+      "source_sha256": "b56b09bb5de1a723dea633d63d2519c5558669dfd27df08fdaafb32a33e759e8"
+    },
+    {
+      "path": "studies/01_macro_indicators/factorial_comparison/experiments/indicator_lag_v2_20261107/experiment.py",
+      "owner": "Yuxin Jin; macro inputs Kun Chen",
+      "origin": "github_exports/ecb-ces-survey-simulation/macro_regime_evaluation/studies/01_Eight_Configurations_Reference/experiments/indicator_lag_v2_20261107/experiment.py",
+      "kind": "source",
+      "source_sha256": "de84adb4300caf3cf4fc528a5ef85d383308aaaf2f527e5ebdb7db4e6c4cfc8d"
+    },
+    {
+      "path": "studies/01_macro_indicators/factorial_comparison/experiments/indicator_lag_v2_20261107/finalize_results.py",
+      "owner": "Yuxin Jin; macro inputs Kun Chen",
+      "origin": "github_exports/ecb-ces-survey-simulation/macro_regime_evaluation/studies/01_Eight_Configurations_Reference/experiments/indicator_lag_v2_20261107/finalize_results.py",
+      "kind": "source",
+      "source_sha256": "cdfda2e86a1eb224bcadbc7d0fa60c18edc51eaf65354ca0ee31356103a84f1e"
+    },
+    {
+      "path": "studies/01_macro_indicators/factorial_comparison/experiments/legacy_lag_completion_20261107/run_legacy_completion.py",
+      "owner": "Yuxin Jin; macro inputs Kun Chen",
+      "origin": "github_exports/ecb-ces-survey-simulation/macro_regime_evaluation/studies/01_Eight_Configurations_Reference/experiments/legacy_lag_completion_20261107/run_legacy_completion.py",
+      "kind": "source",
+      "source_sha256": "79be52a27271154bbf22b963a95a6f45beb41854784b8a8f36dde80c67337da5"
+    },
+    {
+      "path": "studies/01_macro_indicators/factorial_comparison/private_artifact_inventory.json",
+      "owner": "Yuxin Jin; macro inputs Kun Chen",
+      "origin": "github_exports/ecb-ces-survey-simulation/macro_regime_evaluation/studies/01_Eight_Configurations_Reference/private_artifact_inventory.json",
+      "kind": "source",
+      "source_sha256": "b1a1872b057caea0eb2aa2d56d773e55669ccd4f69176cf81aef7025717a8f3d"
+    },
+    {
+      "path": "studies/01_macro_indicators/factorial_comparison/published_results/recomputed_results/by_country.csv",
+      "owner": "Yuxin Jin; macro inputs Kun Chen",
+      "origin": "github_exports/ecb-ces-survey-simulation/macro_regime_evaluation/studies/01_Eight_Configurations_Reference/published_results/recomputed_results/by_country.csv",
+      "kind": "source",
+      "source_sha256": "750222fc93baba820da4f9fd358cb5d0aaba5f6b0a9171ba9c6ccb7bf28b0542"
+    },
+    {
+      "path": "studies/01_macro_indicators/factorial_comparison/published_results/recomputed_results/configuration_summary.csv",
+      "owner": "Yuxin Jin; macro inputs Kun Chen",
+      "origin": "github_exports/ecb-ces-survey-simulation/macro_regime_evaluation/studies/01_Eight_Configurations_Reference/published_results/recomputed_results/configuration_summary.csv",
+      "kind": "source",
+      "source_sha256": "84bfc6931ebb014167e34d46f614622eb0662c39c586f644961263a90585eebd"
+    },
+    {
+      "path": "studies/01_macro_indicators/factorial_comparison/requirements.txt",
+      "owner": "Yuxin Jin; macro inputs Kun Chen",
+      "origin": "github_exports/ecb-ces-survey-simulation/macro_regime_evaluation/studies/01_Eight_Configurations_Reference/requirements.txt",
+      "kind": "source",
+      "source_sha256": "4fcc096d55429248559980baa27c92672f37bd1447abf6296f65d6e905d85a3b"
+    },
+    {
+      "path": "studies/04_regime_distribution/legacy_regime_forecasts/04_Regime_Subgroups_Reasons_Forecasts.ipynb",
+      "owner": "Yuxin Jin",
+      "origin": "github_exports/ecb-ces-survey-simulation/macro_regime_evaluation/studies/04_Regime_Subgroups_Reasons_Forecasts/04_Regime_Subgroups_Reasons_Forecasts.ipynb",
+      "kind": "source",
+      "source_sha256": "47cc868ee0d760e2def32bccbfeb6dede1b49960e7985f9419a089e300f710db"
+    },
+    {
+      "path": "studies/04_regime_distribution/legacy_regime_forecasts/ORIGINAL_RUNTIME_VERSIONS.txt",
+      "owner": "Yuxin Jin",
+      "origin": "github_exports/ecb-ces-survey-simulation/macro_regime_evaluation/studies/04_Regime_Subgroups_Reasons_Forecasts/ORIGINAL_RUNTIME_VERSIONS.txt",
+      "kind": "source",
+      "source_sha256": "ffc6b6559361ce60c7577e04dfce47c5c33bada839c2b4dee2f48dc9e43284c0"
+    },
+    {
+      "path": "studies/04_regime_distribution/legacy_regime_forecasts/README.md",
+      "owner": "Yuxin Jin",
+      "origin": "github_exports/ecb-ces-survey-simulation/macro_regime_evaluation/studies/04_Regime_Subgroups_Reasons_Forecasts/README.md",
+      "kind": "source",
+      "source_sha256": "c9faa3641a65b9f5bcd287eb9bc7ec339b844727d0d9dd42971dde2cc056f9be"
+    },
+    {
+      "path": "studies/04_regime_distribution/legacy_regime_forecasts/private_artifact_inventory.json",
+      "owner": "Yuxin Jin",
+      "origin": "github_exports/ecb-ces-survey-simulation/macro_regime_evaluation/studies/04_Regime_Subgroups_Reasons_Forecasts/private_artifact_inventory.json",
+      "kind": "source",
+      "source_sha256": "149afe23226215c2f8fbf4031872750a94d922ad3be38fe83fb19989cff26ee1"
+    },
+    {
+      "path": "studies/04_regime_distribution/legacy_regime_forecasts/published_results/results/predictive_regime_20261201/forecast_backtest_summary.csv",
+      "owner": "Yuxin Jin",
+      "origin": "github_exports/ecb-ces-survey-simulation/macro_regime_evaluation/studies/04_Regime_Subgroups_Reasons_Forecasts/published_results/results/predictive_regime_20261201/forecast_backtest_summary.csv",
+      "kind": "source",
+      "source_sha256": "63de1e6034df5fc4f32c2b1c1e381250b08f76e24d58da4e9c6e22d6e50bf8b3"
+    },
+    {
+      "path": "studies/04_regime_distribution/legacy_regime_forecasts/published_results/results/predictive_regime_20261201/numeric_forecast_backtest.csv",
+      "owner": "Yuxin Jin",
+      "origin": "github_exports/ecb-ces-survey-simulation/macro_regime_evaluation/studies/04_Regime_Subgroups_Reasons_Forecasts/published_results/results/predictive_regime_20261201/numeric_forecast_backtest.csv",
+      "kind": "source",
+      "source_sha256": "3c62d5fafd9aa334ec74416d10809311ad44e6836ebe1f5ad244078fc28286d6"
+    },
+    {
+      "path": "studies/04_regime_distribution/legacy_regime_forecasts/published_results/results/predictive_regime_20261201/protocol.json",
+      "owner": "Yuxin Jin",
+      "origin": "github_exports/ecb-ces-survey-simulation/macro_regime_evaluation/studies/04_Regime_Subgroups_Reasons_Forecasts/published_results/results/predictive_regime_20261201/protocol.json",
+      "kind": "source",
+      "source_sha256": "dfdc106431de2d12d981a99deba1382fe3b21ff67056337f7fe2eb50d6c9517c"
+    },
+    {
+      "path": "studies/04_regime_distribution/legacy_regime_forecasts/published_results/results/predictive_regime_20261201/quality_checks.csv",
+      "owner": "Yuxin Jin",
+      "origin": "github_exports/ecb-ces-survey-simulation/macro_regime_evaluation/studies/04_Regime_Subgroups_Reasons_Forecasts/published_results/results/predictive_regime_20261201/quality_checks.csv",
+      "kind": "source",
+      "source_sha256": "8e68c152a7fb5d36ce0eb83f270512a66ba4e5bb8377f03046c235706cb1c54b"
+    },
+    {
+      "path": "studies/04_regime_distribution/legacy_regime_forecasts/published_results/results/predictive_regime_20261201/training_maturity_audit.csv",
+      "owner": "Yuxin Jin",
+      "origin": "github_exports/ecb-ces-survey-simulation/macro_regime_evaluation/studies/04_Regime_Subgroups_Reasons_Forecasts/published_results/results/predictive_regime_20261201/training_maturity_audit.csv",
+      "kind": "source",
+      "source_sha256": "794546ae529993247c3096a8a4e67163164b82a57744b52574cbbcb928cde4ce"
+    },
+    {
+      "path": "studies/04_regime_distribution/legacy_regime_forecasts/published_results/results/regime_reason_audit_20261201/cross_prompt_summary.csv",
+      "owner": "Yuxin Jin",
+      "origin": "github_exports/ecb-ces-survey-simulation/macro_regime_evaluation/studies/04_Regime_Subgroups_Reasons_Forecasts/published_results/results/regime_reason_audit_20261201/cross_prompt_summary.csv",
+      "kind": "source",
+      "source_sha256": "3a4effb3ff74fd33206cefa0c54ef3504088f1e24c7dfe7d6ff16f06a214ecfb"
+    },
+    {
+      "path": "studies/04_regime_distribution/legacy_regime_forecasts/published_results/results/regime_reason_audit_20261201/reported_source_change_summary.csv",
+      "owner": "Yuxin Jin",
+      "origin": "github_exports/ecb-ces-survey-simulation/macro_regime_evaluation/studies/04_Regime_Subgroups_Reasons_Forecasts/published_results/results/regime_reason_audit_20261201/reported_source_change_summary.csv",
+      "kind": "source",
+      "source_sha256": "b9b593d89df845bd2b5eae6e22316439658b029b9352c211783b01a65a8f79b9"
+    },
+    {
+      "path": "studies/04_regime_distribution/legacy_regime_forecasts/published_results/results/regime_reason_audit_20261201/similarity_summary.csv",
+      "owner": "Yuxin Jin",
+      "origin": "github_exports/ecb-ces-survey-simulation/macro_regime_evaluation/studies/04_Regime_Subgroups_Reasons_Forecasts/published_results/results/regime_reason_audit_20261201/similarity_summary.csv",
+      "kind": "source",
+      "source_sha256": "d8958f173e175ca3b0b0a09cc654077fe9dc116938abad2df8c13b2c05439782"
+    },
+    {
+      "path": "studies/04_regime_distribution/legacy_regime_forecasts/published_results/results/regime_representation_study_20261201/historical_subgroup_changes.csv",
+      "owner": "Yuxin Jin",
+      "origin": "github_exports/ecb-ces-survey-simulation/macro_regime_evaluation/studies/04_Regime_Subgroups_Reasons_Forecasts/published_results/results/regime_representation_study_20261201/historical_subgroup_changes.csv",
+      "kind": "source",
+      "source_sha256": "86886ce3ede4c3ad90370e68172a0a67f6eac482249137620231fc83ed97171f"
+    },
+    {
+      "path": "studies/04_regime_distribution/legacy_regime_forecasts/published_results/results/regime_representation_study_20261201/paired_representation_contrasts.csv",
+      "owner": "Yuxin Jin",
+      "origin": "github_exports/ecb-ces-survey-simulation/macro_regime_evaluation/studies/04_Regime_Subgroups_Reasons_Forecasts/published_results/results/regime_representation_study_20261201/paired_representation_contrasts.csv",
+      "kind": "source",
+      "source_sha256": "3a7c617a17919afbe191dbbe4b2c3f58f40036422ca6be165508cf4e8597a30e"
+    },
+    {
+      "path": "studies/04_regime_distribution/legacy_regime_forecasts/published_results/results/regime_representation_study_20261201/quality_checks.csv",
+      "owner": "Yuxin Jin",
+      "origin": "github_exports/ecb-ces-survey-simulation/macro_regime_evaluation/studies/04_Regime_Subgroups_Reasons_Forecasts/published_results/results/regime_representation_study_20261201/quality_checks.csv",
+      "kind": "source",
+      "source_sha256": "e418232ed8b8740db41847c6aaa06d4cdea0799271794231ff4e148d59181ee0"
+    },
+    {
+      "path": "studies/04_regime_distribution/legacy_regime_forecasts/published_results/results/regime_representation_study_20261201/reason_source_audit.csv",
+      "owner": "Yuxin Jin",
+      "origin": "github_exports/ecb-ces-survey-simulation/macro_regime_evaluation/studies/04_Regime_Subgroups_Reasons_Forecasts/published_results/results/regime_representation_study_20261201/reason_source_audit.csv",
+      "kind": "source",
+      "source_sha256": "b6ba8febcb770167a16001e1233d9860910e8ea2f0280ea021257c79b9f3b65e"
+    },
+    {
+      "path": "studies/04_regime_distribution/legacy_regime_forecasts/published_results/results/regime_representation_study_20261201/representation_metrics.csv",
+      "owner": "Yuxin Jin",
+      "origin": "github_exports/ecb-ces-survey-simulation/macro_regime_evaluation/studies/04_Regime_Subgroups_Reasons_Forecasts/published_results/results/regime_representation_study_20261201/representation_metrics.csv",
+      "kind": "source",
+      "source_sha256": "4b4e7f03a80d80c27da5c5d04fa2a15843535f867ae8948af4bdaf0746388e2b"
+    },
+    {
+      "path": "studies/04_regime_distribution/legacy_regime_forecasts/published_results/results/regime_representation_study_20261201/representation_subgroup_changes.csv",
+      "owner": "Yuxin Jin",
+      "origin": "github_exports/ecb-ces-survey-simulation/macro_regime_evaluation/studies/04_Regime_Subgroups_Reasons_Forecasts/published_results/results/regime_representation_study_20261201/representation_subgroup_changes.csv",
+      "kind": "source",
+      "source_sha256": "9494c85621253937f6efda90194523b4fe9331362ac74464c090f126166eeb26"
+    },
+    {
+      "path": "studies/04_regime_distribution/legacy_regime_forecasts/requirements.txt",
+      "owner": "Yuxin Jin",
+      "origin": "github_exports/ecb-ces-survey-simulation/macro_regime_evaluation/studies/04_Regime_Subgroups_Reasons_Forecasts/requirements.txt",
+      "kind": "source",
+      "source_sha256": "1623d743c855a79e09f10adf810fc83a9283c7756cf4541970d1a0d546b66c23"
+    },
+    {
+      "path": "studies/04_regime_distribution/legacy_regime_forecasts/scripts/audit_regime_reasons_20261201.py",
+      "owner": "Yuxin Jin",
+      "origin": "github_exports/ecb-ces-survey-simulation/macro_regime_evaluation/studies/04_Regime_Subgroups_Reasons_Forecasts/scripts/audit_regime_reasons_20261201.py",
+      "kind": "source",
+      "source_sha256": "4559bb26d5e0ba62c19ff4ea34d3ce571f4e462c9db65a2a7be483da25c7c332"
+    },
+    {
+      "path": "studies/04_regime_distribution/legacy_regime_forecasts/scripts/evaluate_wasserstein2_20261117.py",
+      "owner": "Yuxin Jin",
+      "origin": "github_exports/ecb-ces-survey-simulation/macro_regime_evaluation/studies/04_Regime_Subgroups_Reasons_Forecasts/scripts/evaluate_wasserstein2_20261117.py",
+      "kind": "source",
+      "source_sha256": "c544ccce47d283ef7ffbbc7919a402f0dbfea80ee278d62dba2b62ade2a7ae90"
+    },
+    {
+      "path": "studies/04_regime_distribution/legacy_regime_forecasts/scripts/llm_reason_prompt_pilot_20261117.py",
+      "owner": "Yuxin Jin",
+      "origin": "github_exports/ecb-ces-survey-simulation/macro_regime_evaluation/studies/04_Regime_Subgroups_Reasons_Forecasts/scripts/llm_reason_prompt_pilot_20261117.py",
+      "kind": "source",
+      "source_sha256": "9f2072eb94884e5f6b8513213cf6c4a847dc77a6696c92dd4ea6801d473d5112"
+    },
+    {
+      "path": "studies/04_regime_distribution/legacy_regime_forecasts/scripts/predictive_regime_20261201.py",
+      "owner": "Yuxin Jin",
+      "origin": "github_exports/ecb-ces-survey-simulation/macro_regime_evaluation/studies/04_Regime_Subgroups_Reasons_Forecasts/scripts/predictive_regime_20261201.py",
+      "kind": "source",
+      "source_sha256": "1ab5eb520c10339a12314f2b7b0969fc3f39bcf335a96436ee4b77e657e064c6"
+    },
+    {
+      "path": "studies/04_regime_distribution/legacy_regime_forecasts/scripts/regime_representation_study_20261201.py",
+      "owner": "Yuxin Jin",
+      "origin": "github_exports/ecb-ces-survey-simulation/macro_regime_evaluation/studies/04_Regime_Subgroups_Reasons_Forecasts/scripts/regime_representation_study_20261201.py",
+      "kind": "source",
+      "source_sha256": "c475fcb606efbf7421442bec39bee25952e333843e495b5a70a840fd91d2499a"
+    },
+    {
+      "path": "studies/04_regime_distribution/regime_representation_720/05_Regime_720_Validation.ipynb",
+      "owner": "Yuxin Jin",
+      "origin": "github_exports/ecb-ces-survey-simulation/macro_regime_evaluation/studies/05_Regime_720_Validation/05_Regime_720_Validation.ipynb",
+      "kind": "source",
+      "source_sha256": "565785e719cbb0113d8cc4bc57125249177fd8be5967be761568fff17d234feb"
+    },
+    {
+      "path": "studies/04_regime_distribution/regime_representation_720/README.md",
+      "owner": "Yuxin Jin",
+      "origin": "github_exports/ecb-ces-survey-simulation/macro_regime_evaluation/studies/05_Regime_720_Validation/README.md",
+      "kind": "source",
+      "source_sha256": "0692f960f94ec02bf6607bda03353fde21eb3ae500c3efc99a09e809405308b2"
+    },
+    {
+      "path": "studies/04_regime_distribution/regime_representation_720/private_artifact_inventory.json",
+      "owner": "Yuxin Jin",
+      "origin": "github_exports/ecb-ces-survey-simulation/macro_regime_evaluation/studies/05_Regime_720_Validation/private_artifact_inventory.json",
+      "kind": "source",
+      "source_sha256": "c858d4f59a99013e32587581ac0c8c0229825cd4f630e64bf0133c01b12a80b1"
+    },
+    {
+      "path": "studies/04_regime_distribution/regime_representation_720/published_results/results/regime_representation_720_20261201/complete_explanation_uniqueness.csv",
+      "owner": "Yuxin Jin",
+      "origin": "github_exports/ecb-ces-survey-simulation/macro_regime_evaluation/studies/05_Regime_720_Validation/published_results/results/regime_representation_720_20261201/complete_explanation_uniqueness.csv",
+      "kind": "source",
+      "source_sha256": "59e72d12525208cb8bdef835de92ef8e3394f80d96ccfe6ef70dbf482ec90802"
+    },
+    {
+      "path": "studies/04_regime_distribution/regime_representation_720/published_results/results/regime_representation_720_20261201/metrics_by_history_availability.csv",
+      "owner": "Yuxin Jin",
+      "origin": "github_exports/ecb-ces-survey-simulation/macro_regime_evaluation/studies/05_Regime_720_Validation/published_results/results/regime_representation_720_20261201/metrics_by_history_availability.csv",
+      "kind": "source",
+      "source_sha256": "e589c0874c2e901f8d0b8d36594adef19770964d7d4ae8278def7b3ce5057593"
+    },
+    {
+      "path": "studies/04_regime_distribution/regime_representation_720/published_results/results/regime_representation_720_20261201/old_180_and_new_720_descriptive.csv",
+      "owner": "Yuxin Jin",
+      "origin": "github_exports/ecb-ces-survey-simulation/macro_regime_evaluation/studies/05_Regime_720_Validation/published_results/results/regime_representation_720_20261201/old_180_and_new_720_descriptive.csv",
+      "kind": "source",
+      "source_sha256": "b4d34a069563f001e47f12dfd8265a41fad1abfb2e7158e7171b0f08c424071f"
+    },
+    {
+      "path": "studies/04_regime_distribution/regime_representation_720/published_results/results/regime_representation_720_20261201/paired_inference_with_intervals.csv",
+      "owner": "Yuxin Jin",
+      "origin": "github_exports/ecb-ces-survey-simulation/macro_regime_evaluation/studies/05_Regime_720_Validation/published_results/results/regime_representation_720_20261201/paired_inference_with_intervals.csv",
+      "kind": "source",
+      "source_sha256": "efc5858fd8faa5f2e376693799be5160a6d10f9242fe29cc48cedf59eb14d615"
+    },
+    {
+      "path": "studies/04_regime_distribution/regime_representation_720/published_results/results/regime_representation_720_20261201/quality_checks.csv",
+      "owner": "Yuxin Jin",
+      "origin": "github_exports/ecb-ces-survey-simulation/macro_regime_evaluation/studies/05_Regime_720_Validation/published_results/results/regime_representation_720_20261201/quality_checks.csv",
+      "kind": "source",
+      "source_sha256": "b0d350adb71fcdeca94c46306b4a64a6054f452f8a7bd7d30f74fa6d226b5d37"
+    },
+    {
+      "path": "studies/04_regime_distribution/regime_representation_720/published_results/results/regime_representation_720_20261201/reason_repetition_by_source.csv",
+      "owner": "Yuxin Jin",
+      "origin": "github_exports/ecb-ces-survey-simulation/macro_regime_evaluation/studies/05_Regime_720_Validation/published_results/results/regime_representation_720_20261201/reason_repetition_by_source.csv",
+      "kind": "source",
+      "source_sha256": "2abe0643e7e5f9d25372660fe69e31eed667aa3dbdb1208ea84c4866ca2a48c1"
+    },
+    {
+      "path": "studies/04_regime_distribution/regime_representation_720/published_results/results/regime_representation_720_20261201/reason_source_audit.csv",
+      "owner": "Yuxin Jin",
+      "origin": "github_exports/ecb-ces-survey-simulation/macro_regime_evaluation/studies/05_Regime_720_Validation/published_results/results/regime_representation_720_20261201/reason_source_audit.csv",
+      "kind": "source",
+      "source_sha256": "a8774dca6a022870aa0ea9988b3a7e1cb141b608d3d4d6b89cb8b031fbaee5f6"
+    },
+    {
+      "path": "studies/04_regime_distribution/regime_representation_720/published_results/results/regime_representation_720_20261201/representation_metrics.csv",
+      "owner": "Yuxin Jin",
+      "origin": "github_exports/ecb-ces-survey-simulation/macro_regime_evaluation/studies/05_Regime_720_Validation/published_results/results/regime_representation_720_20261201/representation_metrics.csv",
+      "kind": "source",
+      "source_sha256": "987650ca52653db7e19a9857b435aac0f0dea917af10a088a804d659d751130c"
+    },
+    {
+      "path": "studies/04_regime_distribution/regime_representation_720/published_results/results/regime_representation_720_20261201/representation_subgroup_changes.csv",
+      "owner": "Yuxin Jin",
+      "origin": "github_exports/ecb-ces-survey-simulation/macro_regime_evaluation/studies/05_Regime_720_Validation/published_results/results/regime_representation_720_20261201/representation_subgroup_changes.csv",
+      "kind": "source",
+      "source_sha256": "f16512127f599f53b2e17f6fd1aada3e94a413b182a5b9dc9b941158c9d728ef"
+    },
+    {
+      "path": "studies/04_regime_distribution/regime_representation_720/published_results/results/regime_representation_720_20261201/sample_size_matched_history_repetition.csv",
+      "owner": "Yuxin Jin",
+      "origin": "github_exports/ecb-ces-survey-simulation/macro_regime_evaluation/studies/05_Regime_720_Validation/published_results/results/regime_representation_720_20261201/sample_size_matched_history_repetition.csv",
+      "kind": "source",
+      "source_sha256": "4a94afd2f020a12468f2c9a071028c764011123b833f67ad8572972ce8d5d4cd"
+    },
+    {
+      "path": "studies/04_regime_distribution/regime_representation_720/requirements.txt",
+      "owner": "Yuxin Jin",
+      "origin": "github_exports/ecb-ces-survey-simulation/macro_regime_evaluation/studies/05_Regime_720_Validation/requirements.txt",
+      "kind": "source",
+      "source_sha256": "1623d743c855a79e09f10adf810fc83a9283c7756cf4541970d1a0d546b66c23"
+    },
+    {
+      "path": "studies/04_regime_distribution/regime_representation_720/scripts/evaluate_wasserstein2_20261117.py",
+      "owner": "Yuxin Jin",
+      "origin": "github_exports/ecb-ces-survey-simulation/macro_regime_evaluation/studies/05_Regime_720_Validation/scripts/evaluate_wasserstein2_20261117.py",
+      "kind": "source",
+      "source_sha256": "c544ccce47d283ef7ffbbc7919a402f0dbfea80ee278d62dba2b62ade2a7ae90"
+    },
+    {
+      "path": "studies/04_regime_distribution/regime_representation_720/scripts/extract_reason_repetition_examples_20261201.py",
+      "owner": "Yuxin Jin",
+      "origin": "github_exports/ecb-ces-survey-simulation/macro_regime_evaluation/studies/05_Regime_720_Validation/scripts/extract_reason_repetition_examples_20261201.py",
+      "kind": "source",
+      "source_sha256": "dbb05ef01fd69df5561d0a886b7babef2c806d87ef625eb4fd16b4bfcedbc0a3"
+    },
+    {
+      "path": "studies/04_regime_distribution/regime_representation_720/scripts/finalize_regime_720_20261201.py",
+      "owner": "Yuxin Jin",
+      "origin": "github_exports/ecb-ces-survey-simulation/macro_regime_evaluation/studies/05_Regime_720_Validation/scripts/finalize_regime_720_20261201.py",
+      "kind": "source",
+      "source_sha256": "cafa971a33fe6d167010503bfb053e931dac76ae973872189d0d204bb554ecd7"
+    },
+    {
+      "path": "studies/04_regime_distribution/regime_representation_720/scripts/llm_reason_prompt_pilot_20261117.py",
+      "owner": "Yuxin Jin",
+      "origin": "github_exports/ecb-ces-survey-simulation/macro_regime_evaluation/studies/05_Regime_720_Validation/scripts/llm_reason_prompt_pilot_20261117.py",
+      "kind": "source",
+      "source_sha256": "9f2072eb94884e5f6b8513213cf6c4a847dc77a6696c92dd4ea6801d473d5112"
+    },
+    {
+      "path": "studies/04_regime_distribution/regime_representation_720/scripts/regime_representation_720_20261201.py",
+      "owner": "Yuxin Jin",
+      "origin": "github_exports/ecb-ces-survey-simulation/macro_regime_evaluation/studies/05_Regime_720_Validation/scripts/regime_representation_720_20261201.py",
+      "kind": "source",
+      "source_sha256": "f904fb621c2bac008a81a908a6924a5d526c7ce4227cd9715edfdc99c274ad54"
+    },
+    {
+      "path": "studies/04_regime_distribution/scripts/independent_hmm_20261215/README_EN_ZH.txt",
+      "owner": "Yuxin Jin",
+      "origin": "scripts/independent_hmm_20261215/README_EN_ZH.txt",
+      "kind": "source",
+      "source_sha256": "91cdb70435e34ca233f0286081d127f3ba2399b20e15fee7ec3e22620446b865"
+    },
+    {
+      "path": "studies/04_regime_distribution/scripts/independent_hmm_20261215/evaluate.py",
+      "owner": "Yuxin Jin",
+      "origin": "scripts/independent_hmm_20261215/evaluate.py",
+      "kind": "source",
+      "source_sha256": "912bd694b185e8c64f97d5e44fc929ef4ce3dd955683c3495638ec0382a02abb"
+    },
+    {
+      "path": "studies/04_regime_distribution/scripts/independent_hmm_20261215/mapping_sensitivity.py",
+      "owner": "Yuxin Jin",
+      "origin": "scripts/independent_hmm_20261215/mapping_sensitivity.py",
+      "kind": "source",
+      "source_sha256": "6fc0485f5c55ec7a16610b01d9c8b04534ad56e0de3bd1c230e90803ce195816"
+    },
+    {
+      "path": "studies/04_regime_distribution/scripts/independent_hmm_20261215/requirements.txt",
+      "owner": "Yuxin Jin",
+      "origin": "scripts/independent_hmm_20261215/requirements.txt",
+      "kind": "source",
+      "source_sha256": "02e5868cdb56730d0f1a308f60db548cfca5207e53dd06f56c10f263e4da7ed4"
+    },
+    {
+      "path": "studies/04_regime_distribution/scripts/independent_hmm_20261215/train_forecast.py",
+      "owner": "Yuxin Jin",
+      "origin": "scripts/independent_hmm_20261215/train_forecast.py",
+      "kind": "source",
+      "source_sha256": "66a1089cab06c45a0b578860f9827f38f137a23815af3d0ab5f4cacb45b4448b"
+    },
+    {
+      "path": "studies/04_regime_distribution/scripts/independent_hmm_20261215/verify.py",
+      "owner": "Yuxin Jin",
+      "origin": "scripts/independent_hmm_20261215/verify.py",
+      "kind": "source",
+      "source_sha256": "c7adc0df853d2f8adbd3b0b71d1020a7d14815917bfaffb754c54d4aa8bc90b0"
+    },
+    {
+      "path": "studies/04_regime_distribution/scripts/hmm_questionnaire_20261215/README.txt",
+      "owner": "Yuxin Jin",
+      "origin": "scripts/hmm_questionnaire_20261215/README.txt",
+      "kind": "source",
+      "source_sha256": "e5c1df8b678e4f9bb5202ec0133b807f06b0e2ddb8dbe4f3f0166d7dd6c4a27a"
+    },
+    {
+      "path": "studies/04_regime_distribution/scripts/hmm_questionnaire_20261215/calibration_environment.json",
+      "owner": "Yuxin Jin",
+      "origin": "scripts/hmm_questionnaire_20261215/calibration_environment.json",
+      "kind": "source",
+      "source_sha256": "6fd9be4187da84559ce76a4993f06086d2a0a4f3c5a7a1dbf6f9d1fe8ac482d3"
+    },
+    {
+      "path": "studies/04_regime_distribution/scripts/hmm_questionnaire_20261215/evaluate.py",
+      "owner": "Yuxin Jin",
+      "origin": "scripts/hmm_questionnaire_20261215/evaluate.py",
+      "kind": "source",
+      "source_sha256": "2adffde7214494996c4ce38e18c462e0567458b0fd3ba42d50aa43e82fb1eb1d"
+    },
+    {
+      "path": "studies/04_regime_distribution/scripts/hmm_questionnaire_20261215/experiment.py",
+      "owner": "Yuxin Jin",
+      "origin": "scripts/hmm_questionnaire_20261215/experiment.py",
+      "kind": "source",
+      "source_sha256": "b0376aaa73fea9c0eae46579b42d9e6b4620023c91bdefbc9140c52b96cd3650"
+    },
+    {
+      "path": "studies/04_regime_distribution/scripts/hmm_questionnaire_20261215/hmm_environment.json",
+      "owner": "Yuxin Jin",
+      "origin": "scripts/hmm_questionnaire_20261215/hmm_environment.json",
+      "kind": "source",
+      "source_sha256": "af53d65e922aec5cbd4b359c0f7cbb3cc3f65ddc3dc7fa64577f17599e97d08d"
+    },
+    {
+      "path": "studies/04_regime_distribution/scripts/hmm_questionnaire_20261215/report.py",
+      "owner": "Yuxin Jin",
+      "origin": "scripts/hmm_questionnaire_20261215/report.py",
+      "kind": "source",
+      "source_sha256": "fd18f25915a6776d10af776f3c937a62855c744e5e5d8bfc5b31d9967d99fe6a"
+    },
+    {
+      "path": "studies/04_regime_distribution/scripts/hmm_questionnaire_20261215/requirements_calibration.txt",
+      "owner": "Yuxin Jin",
+      "origin": "scripts/hmm_questionnaire_20261215/requirements_calibration.txt",
+      "kind": "source",
+      "source_sha256": "f104960c0acd7063d07fdeceac367855c943ae36ae3ea03fb195b8c4b6578a92"
+    },
+    {
+      "path": "studies/04_regime_distribution/scripts/hmm_questionnaire_20261215/requirements_hmm.txt",
+      "owner": "Yuxin Jin",
+      "origin": "scripts/hmm_questionnaire_20261215/requirements_hmm.txt",
+      "kind": "source",
+      "source_sha256": "9b59a27a9a5d433a56e8f3bcdc422bb82b6bedcdb84df76daf50a322a6b3cdf8"
+    },
+    {
+      "path": "studies/04_regime_distribution/scripts/hmm_questionnaire_20261215/subgroups.py",
+      "owner": "Yuxin Jin",
+      "origin": "scripts/hmm_questionnaire_20261215/subgroups.py",
+      "kind": "source",
+      "source_sha256": "e3b280e8fca7cef8befc57e41ba1a67ae95f6bedca1c99eb7df8d10443645091"
+    },
+    {
+      "path": "studies/04_regime_distribution/scripts/hmm_questionnaire_20261215/verify.py",
+      "owner": "Yuxin Jin",
+      "origin": "scripts/hmm_questionnaire_20261215/verify.py",
+      "kind": "source",
+      "source_sha256": "50e4036983e789db0fbb7855e52504e03d189681e159d6189ec6162a1cb6317d"
+    },
+    {
+      "path": "studies/04_regime_distribution/scripts/regime_followup_20261215/add_baselines.py",
+      "owner": "Yuxin Jin",
+      "origin": "scripts/regime_followup_20261215/add_baselines.py",
+      "kind": "source",
+      "source_sha256": "1d055ba9ea6744b8025fa6856c5d0c6e93326302665985cc52d37571ff63b726"
+    },
+    {
+      "path": "studies/04_regime_distribution/scripts/regime_followup_20261215/diagnose.py",
+      "owner": "Yuxin Jin",
+      "origin": "scripts/regime_followup_20261215/diagnose.py",
+      "kind": "source",
+      "source_sha256": "150118dd222be112b146078dc8f3a8d226c2424fcc93868804f45b9fc324b47c"
+    },
+    {
+      "path": "studies/04_regime_distribution/scripts/regime_followup_20261215/evaluate.py",
+      "owner": "Yuxin Jin",
+      "origin": "scripts/regime_followup_20261215/evaluate.py",
+      "kind": "source",
+      "source_sha256": "5f88c271e942e2d3e94873fcbef5e93399b8cbffea42d77066d0004b884c06dd"
+    },
+    {
+      "path": "studies/04_regime_distribution/scripts/regime_followup_20261215/experiments.py",
+      "owner": "Yuxin Jin",
+      "origin": "scripts/regime_followup_20261215/experiments.py",
+      "kind": "source",
+      "source_sha256": "aca1f3042715ae58755bcaf30f3dd2572475e8a95cb8433aafa24f9fc8390f3a"
+    },
+    {
+      "path": "studies/04_regime_distribution/scripts/regime_followup_20261215/requirements.txt",
+      "owner": "Yuxin Jin",
+      "origin": "scripts/regime_followup_20261215/requirements.txt",
+      "kind": "source",
+      "source_sha256": "ffc1e53de2f26ee93a4d768962658a7ca0cd2f757918177c81b8bd1b7c6ae844"
+    },
+    {
+      "path": "studies/04_regime_distribution/scripts/regime_followup_20261215/run_all.py",
+      "owner": "Yuxin Jin",
+      "origin": "scripts/regime_followup_20261215/run_all.py",
+      "kind": "source",
+      "source_sha256": "e6713589e1f1e2468a6584f9895f3da01ca9ee947cb46ad43a7afec814e40c99"
+    },
+    {
+      "path": "studies/04_regime_distribution/scripts/regime_followup_20261215/verify_report.py",
+      "owner": "Yuxin Jin",
+      "origin": "scripts/regime_followup_20261215/verify_report.py",
+      "kind": "source",
+      "source_sha256": "47211232aac82698c57c9f94cd9195a3ca191a664bd006b970c028fb6791cdcc"
+    },
+    {
+      "path": "studies/04_regime_distribution/evaluation/evaluate_subgroups.py",
+      "owner": "Yuxin Jin",
+      "origin": "scripts/final_report_latex_20261222/evaluate_subgroups.py",
+      "kind": "source; repository-local import/path adaptation",
+      "source_sha256": "659da48f18f87143860ad6feb4936125977693b2da86207d5f9fc223c85c2691"
+    },
+    {
+      "path": "studies/04_regime_distribution/evaluation/verify_cached_results.py",
+      "owner": "Yuxin Jin",
+      "origin": "scripts/final_delivery_20261222/verify_cached_results.py",
+      "kind": "source; repository-local import/path adaptation",
+      "source_sha256": "cd1bd69b5da0e75dbebaf2a7e21998ec2ba055c53759827f5b7cb698bc4cbbe2"
+    },
+    {
+      "path": "studies/04_regime_distribution/evaluation/requirements.txt",
+      "owner": "Yuxin Jin",
+      "origin": "scripts/final_report_latex_20261222/requirements.txt",
+      "kind": "source; repository-local import/path adaptation",
+      "source_sha256": "038e1c8d13f6c77ad2ec823a22552151ad228b8e93f0f4ad530988c0bef9ba44"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "source_sha256": {
+    "results/legacy_lag_completion_20261107/all_eight_predictions.csv": "aed118b8f2bdd5e485186ad1cbc733321b22e80872721ddbc325024e26fa3af5",
+    "results/distribution_evaluation_20261117/configuration_summary.csv": "f188b17726ba8d90f0cc8a81fef013ae86b71c9fe79f81a2c0eeb29b6c6c4d4c",
+    "results/distribution_evaluation_20261117/pooled.csv": "703a73ae18b2801b482833fccfb754e4036179b8b4beb1995543323150bc2395",
+    "results/distribution_evaluation_20261117/by_country.csv": "2f661255da11496ab3beb818913b8b7a1a84b0195ae028e1901b8c6d52de2c0d",
+    "results/distribution_evaluation_20261117/by_month.csv": "361fcc355cfa70bffc8c88fa37d65083cc85a82296d279088d554f19d9e7f38f",
+    "results/distribution_evaluation_20261117/by_country_month.csv": "a395257d08107ae0ed546fb6bb7284bf5b30ee331b74ae18d25fad033effe0e0"
+  },
+  "interpretation_of_two": "Wasserstein p=2; not confirmed with TA",
+  "support": [
+    1.0,
+    2.0,
+    3.0,
+    4.0,
+    5.0
+  ],
+  "primary": "mean of country-month W2",
+  "weight": "unweighted fixed sample",
+  "checks_passed": 23
+}

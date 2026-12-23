@@ -1,0 +1,17 @@
+[
+  {
+    "path": "recomputed_results/by_country.csv",
+    "sha256": "975768c8451bf8870918a9119eeefba0f274de951ee752b8dba7b812bd989a29",
+    "bytes": 4344
+  },
+  {
+    "path": "recomputed_results/configuration_summary.csv",
+    "sha256": "0017c01bfe8046b399228a6bd32e042bab881db19b6062378dc31c79d0becefb",
+    "bytes": 742
+  },
+  {
+    "path": "data/all_eight_predictions.csv",
+    "sha256": "aed118b8f2bdd5e485186ad1cbc733321b22e80872721ddbc325024e26fa3af5",
+    "bytes": 1871567
+  }
+]

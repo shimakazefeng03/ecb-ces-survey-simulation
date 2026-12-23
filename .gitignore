@@ -53,3 +53,11 @@ __pycache__/
 /review-stage/
 /idea-stage/
 /refine-logs/
+
+# Authorized private restores and regenerated notebook outputs
+**/all_eight_predictions.csv
+**/answers_full*
+**/private_inputs/
+**/private_artifacts/
+**/calibration_cache/
+**/.ipynb_checkpoints/
